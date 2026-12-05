@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+*.key
+
+# OS / tooling noise
+.DS_Store
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# Personal data that must never reach git history (hiring candidates, compensation)
+**/candidates/
+**/private/
+
+# Local agent state
+.claude/
+
+# Upgrade metadata/backups belong only to private vaults
+.template/
+
+# Generated build outputs and Python noise
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+.obsidian/plugins/

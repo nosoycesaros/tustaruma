@@ -1,0 +1,8 @@
+{
+  "name": "second-brain",
+  "version": "0.1.0-beta.1",
+  "description": "Optional Claude adapters for Tustaruma personal-vault workflows. Requires separate vault access and canonical .agents/skills/ files.",
+  "author": {
+    "name": "César Zapata"
+  }
+}
