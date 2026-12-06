@@ -142,7 +142,8 @@ class ReleaseTests(unittest.TestCase):
                      'wiki/SCHEMA.md', 'wiki/projects/_template.md', 'wiki/role/priorities.md',
                      'workstations/communications/AGENTS.md', 'workstations/communications/MEMORY.md',
                      'workstations/communications/resources/styles.md',
-                     'openspec/config.yaml', 'openspec/changes/foundation/tasks.md'):
+                     'openspec/config.yaml', 'openspec/changes/foundation/tasks.md',
+                     'MAINTAINERS.md', '_setup/ROUTINES.md'):
             self.put(name)
         result = release.build(self.root)
         manifest_path = self.root / 'template-manifest.json'
@@ -159,8 +160,11 @@ class ReleaseTests(unittest.TestCase):
             self.assertEqual(manifest['ownership'][name], owner)
         self.assertIn('OWNERSHIP.md', manifest['files'])
         self.assertNotIn('openspec/config.yaml', manifest['files'])
+        self.assertNotIn('MAINTAINERS.md', manifest['files'])
+        self.assertIn('_setup/ROUTINES.md', manifest['files'])
         with zipfile.ZipFile(self.root / result) as archive:
             self.assertIn('openspec/config.yaml', archive.namelist())
+            self.assertIn('MAINTAINERS.md', archive.namelist())
         manifest['ownership']['resources/personal-rules.md'] = 'template'
         manifest_path.write_text(json.dumps(manifest))
         self.assertTrue(any('ownership' in error.lower() for error in release.check(self.root)))

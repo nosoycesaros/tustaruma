@@ -37,7 +37,7 @@ workstations/
   _archive/                Archived project folders, if explicitly moved
 .agents/defaults/          Maintained common rules
 .agents/skills/            Agent-neutral procedures
-_setup/                    Optional adapter source and maintainer notes
+_setup/                    Optional adapter source and upkeep prompts
 ```
 
 ## Start small
@@ -105,4 +105,4 @@ The public template contains placeholders and generic examples. The personalized
 
 Do not put credentials in the vault. Limit health, financial, relationship and third-party details to what is needed and explicitly approved. Optional professional content may have additional confidentiality obligations.
 
-Development target: `0.1.0-beta.1`, not a released beta. File ownership is explicit: user-owned context/history is seeded once, maintained procedures can update, and integration entry points use conflict guards. See `OWNERSHIP.md`. Licensed under MIT; see `LICENSE`. Read `UPGRADE.md` for safe updates and `_setup/MAINTAINERS.md` for public release preparation.
+Development target: `0.1.0-beta.1`, not a released beta. File ownership is explicit: user-owned context/history is seeded once, maintained procedures can update, and integration entry points use conflict guards. See `OWNERSHIP.md`. Licensed under MIT; see `LICENSE`. Read `UPGRADE.md` for safe updates.

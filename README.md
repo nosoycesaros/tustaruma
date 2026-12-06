@@ -10,7 +10,9 @@ Use a text editor, an optional Obsidian vault, or any agent that can read and wr
 
 The downloaded template is public material. Your personalized vault is PRIVATE. Keep them in separate directories, and never submit your filled-in vault as a template contribution. `.gitignore` is not a privacy boundary: it does not make notes confidential, remove history or prevent sharing, synchronization or agent access.
 
-Start with [START-HERE.md](START-HERE.md). For a disposable development trial, prepare the blank template and validate its manifest first:
+Start with [START-HERE.md](START-HERE.md). If this is already an initialized private vault, continue with personalization there; do not run initialization again.
+
+From a separate blank **source checkout**, prepare and validate a disposable development trial:
 
 ```sh
 python3 tools/release.py build
@@ -65,4 +67,4 @@ python3 tools/template.py apply --vault /path/to/private-vault --source /path/to
 
 Use local files first. Before allowing an agent or synchronization service access, review what data it can read, where it sends data, and its retention settings. Do not store credentials in notes. Minimize sensitive personal data and information about other people. Professional use is optional and must respect the applicable confidentiality rules.
 
-The optional Claude adapter in `_setup/plugin/` requires access to the private vault and its canonical `.agents/skills/` files. It is not self-contained. The development builder rebuilds the adapter ZIP from source, but actual client installation has not been tested; it is not advertised as a supported beta adapter. [Maintainer notes](_setup/MAINTAINERS.md) describe the release checks still needed.
+The optional Claude adapter in `_setup/plugin/` requires access to the private vault and its canonical `.agents/skills/` files. It is not self-contained. The development builder rebuilds the adapter ZIP from source, but actual client installation has not been tested; it is not advertised as a supported beta adapter.

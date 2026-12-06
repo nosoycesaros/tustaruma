@@ -12,4 +12,4 @@
 
 ### Limits
 
-No automatic release discovery, executable self-update, signed distribution, background sync, legacy adoption, destructive migration, automatic conflict merge, or crash-recovery guarantee. Read `UPGRADE.md`, `OWNERSHIP.md`, and `RELEASE-READINESS.md` before using experimental tools. Publication, real-agent/client smoke tests and native-platform verification remain separate gates.
+No automatic release discovery, executable self-update, signed distribution, background sync, legacy adoption, destructive migration, automatic conflict merge, or crash-recovery guarantee. Read `UPGRADE.md` and `OWNERSHIP.md` before using experimental tools. Publication, real-agent/client smoke tests and native-platform verification remain separate gates; see `MAINTAINERS.md`.

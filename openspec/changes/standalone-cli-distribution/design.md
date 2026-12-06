@@ -6,7 +6,7 @@ See [proposal.md](proposal.md) for motivation and the three capability specs for
 
 The original folder has been renamed to `tustaruma-template`. Existing edits and deleted bundled-plugin files predate this specification and must be preserved. `tools/template.py` currently provides `init/check/apply` against a local release manifest. Independent review identified two unresolved defects: a declared root `restore.json` can collide with backup metadata; a destination ancestor file can escape preflight and make apply fail after earlier writes. Passing prototype tests do not establish release readiness. The plugin ZIP is still described as legacy/unrebuilt.
 
-**Later scope update:** the owner approved the narrower [first-commit foundation](../first-commit-foundation/design.md), which supersedes the above baseline defect/ZIP status and establishes schema-2 ownership plus guarded local tooling. The standalone distribution architecture below remains future work; no native executables, network updates, installers, remote repositories or releases were created by that foundation.
+**Later scope update:** the owner approved the narrower [first-commit foundation](../archive/2026-12-05-first-commit-foundation/design.md), which supersedes the above baseline defect/ZIP status and establishes schema-2 ownership plus guarded local tooling. The standalone distribution architecture below remains future work; no native executables, network updates, installers, remote repositories or releases were created by that foundation.
 
 ## Goals / Non-Goals
 
@@ -98,5 +98,5 @@ These values do not change the behavioral contract: final public domain/reposito
 ## References and Evidence Limits
 
 - User-supplied installation reference: https://openspec.dev/docs/installation . Indexed official documentation confirms shell/PowerShell entry points, pinned versions, and provenance verification examples; no OpenSpec code is copied into this plan.
-- Local observations: `README.md`, `UPGRADE.md`, `RELEASE-READINESS.md`, `tools/template.py`, Git status, and OpenSpec CLI help/version on 2026-12-05.
+- Local observations: `README.md`, `UPGRADE.md`, the then-existing `RELEASE-READINESS.md`, `tools/template.py`, Git status, and OpenSpec CLI help/version on 2026-12-05.
 - Full-page extraction was unavailable through the configured extraction backend, and direct host retrieval failed DNS. External positioning research uses explicitly identified official indexed documentation, not product runtime testing.

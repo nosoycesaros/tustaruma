@@ -4,9 +4,9 @@ Tustaruma is a personal Markdown workspace under development toward `0.1.0-beta.
 
 ## 1. Separate template and private vault
 
-Keep the trusted downloaded/extracted release as your template source. Choose a separate PRIVATE destination for your notes. Never personalize the public template or push your private vault to its public repository.
+If this is already an initialized PRIVATE vault, skip to step 2. Otherwise, keep the trusted downloaded/extracted release as your template source and choose a separate PRIVATE destination for your notes. Never personalize the public template or push your private vault to its public repository.
 
-For an experimental, disposable baseline-managed trial, use Python 3.10+ from the reviewed source directory. Build and check the manifest before initialization:
+For an experimental, disposable baseline-managed trial, use Python 3.10+ from a reviewed blank source checkout (not the initialized vault). Build and check its manifest before initialization:
 
 ```sh
 python3 tools/release.py build
@@ -14,7 +14,7 @@ python3 tools/release.py check
 python3 tools/template.py init --vault /path/to/private-vault --source /path/to/template
 ```
 
-The destination must be EMPTY. `--source` accepts a trusted local release directory, not a URL. Review the source before executing it. No Python dependencies are required. See [UPGRADE.md](UPGRADE.md) for update behavior.
+The destination must be EMPTY. `--source` accepts a trusted local release directory, not a URL. Review the source before executing it. No Python dependencies are required. A downloaded development snapshot already has a manifest and can be checked without rebuilding. See [UPGRADE.md](UPGRADE.md) for update behavior.
 
 You may instead copy the template into a separate private folder using your file manager. This manual path does not record an upgrade baseline; do not initialize over a personalized folder. Keep backups and reconcile future changes manually unless the upgrade guide provides an explicit migration path.
 

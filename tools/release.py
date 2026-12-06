@@ -13,7 +13,7 @@ SKILLS = ('draft-communication', 'meeting-notes-ingest', 'second-brain-onboardin
           'second-brain-scaffold', 'second-brain-workspace', 'session-audit', 'wiki-refresh')
 INSTALL_ROOT = ('README.md', 'START-HERE.md', 'AGENTS.md', 'CLAUDE.md',
                 'GUIDE.md', 'MEMORY.md', 'UPGRADE.md', 'OWNERSHIP.md', 'LICENSE')
-PUBLIC_ROOT = ('CHANGELOG.md', 'RELEASE-READINESS.md', 'CONTRIBUTING.md',
+PUBLIC_ROOT = ('CHANGELOG.md', 'MAINTAINERS.md', 'CONTRIBUTING.md',
                'SECURITY.md', '.gitignore')
 OBSIDIAN = ('app.json', 'appearance.json', 'community-plugins.json',
             'core-plugins.json', 'graph.json')
@@ -47,7 +47,7 @@ def plugin_files(root):
 
 
 def seed_files(root):
-    patterns = (*INSTALL_ROOT, '_setup/*.md', '_setup/second-brain-plugin.zip',
+    patterns = (*INSTALL_ROOT, '_setup/ROUTINES.md', '_setup/second-brain-plugin.zip',
                 '.agents/defaults/**/*.md',
                 *('.agents/skills/' + skill + '/**/*.md' for skill in SKILLS),
                 'resources/**/*.md', 'wiki/**/*.md',

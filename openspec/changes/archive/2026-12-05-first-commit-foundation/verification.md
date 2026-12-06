@@ -38,4 +38,4 @@ The public checkout was prepared separately from an allowlisted snapshot, withou
 
 ## Not established
 
-No standalone executables, shell/PowerShell installers, remote discovery, executable self-update, native Windows/Linux validation, hosted CI run, actual agent onboarding interoperability test, or optional client/plugin install test was completed. Concurrency, crash-proof recovery and legacy baseline adoption remain unsupported. See RELEASE-READINESS.md and UPGRADE.md for remaining beta gates and limitations.
+No standalone executables, shell/PowerShell installers, remote discovery, executable self-update, native Windows/Linux validation, hosted CI run, actual agent onboarding interoperability test, or optional client/plugin install test was completed. Concurrency, crash-proof recovery and legacy baseline adoption remain unsupported. See MAINTAINERS.md and UPGRADE.md for remaining beta gates and limitations.

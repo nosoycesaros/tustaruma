@@ -31,7 +31,7 @@ None. `openspec list --specs` returned no existing capabilities on 2026-12-05. E
 
 Future implementation affects CLI packaging, release metadata and artifacts, installer scripts, the prototype upgrade core, tests/CI, and installation/upgrade documentation. It does not change the Markdown-first knowledge architecture or require a hosted service, account, agent plugin, telemetry, database, or connector.
 
-**This broader distribution change remains deferred.** The owner subsequently approved the narrower [first-commit foundation](../first-commit-foundation/proposal.md), which implements ownership and local-updater safety without standalone commands/installers. That scoped approval does not authorize global tool installation, system configuration, commits before author confirmation, remote creation, deployment or publication. Existing source history is preserved.
+**This broader distribution change remains deferred.** The owner subsequently approved the narrower [first-commit foundation](../archive/2026-12-05-first-commit-foundation/proposal.md), which implements ownership and local-updater safety without standalone commands/installers. That scoped approval does not authorize global tool installation, system configuration, commits before author confirmation, remote creation, deployment or publication. Existing source history is preserved.
 
 ## Out of Scope
 

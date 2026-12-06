@@ -6,7 +6,7 @@ The public repository is a **blank template**, not your personal vault. Keep the
 
 ## Prepare a development source
 
-From the reviewed blank source checkout:
+From the reviewed blank source checkout, not from an initialized private vault:
 
 ```sh
 python3 tools/release.py build

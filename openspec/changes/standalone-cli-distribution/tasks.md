@@ -1,6 +1,6 @@
 # Tasks
 
-Standalone distribution remains deferred. Narrow safety tasks completed under [first-commit-foundation](../first-commit-foundation/tasks.md) are marked below; this does not complete the CLI or release. Follow TDD for behavioral changes and obtain approval before dependency installation, machine configuration, external writes, or publication.
+Standalone distribution remains deferred. Narrow safety tasks completed under [first-commit-foundation](../archive/2026-12-05-first-commit-foundation/tasks.md) are marked below; this does not complete the CLI or release. Follow TDD for behavioral changes and obtain approval before dependency installation, machine configuration, external writes, or publication.
 
 ## 1. Establish the baseline and prove recovery semantics
 
