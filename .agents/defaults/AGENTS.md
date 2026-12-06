@@ -86,4 +86,4 @@ Use path-qualified `[[wikilinks]]` for real related entities that have pages; do
 
 Read `.agents/skills/<name>/SKILL.md` directly; discovery or plugin support is not required. Canonical skills: `second-brain-workspace`, `second-brain-onboarding`, `second-brain-scaffold`, `meeting-notes-ingest`, `wiki-refresh`, `draft-communication`, `session-audit`.
 
-The optional Claude plugin is only an adapter and requires access to these files in the private vault. Its ZIP is rebuilt from source by the development builder, but has not been tested in an actual host client. See `START-HERE.md` for setup, `GUIDE.md` for architecture and `_setup/ROUTINES.md` for owner-triggered upkeep.
+The optional Claude plugin is only an adapter and requires access to these files in the private vault. Only adapter source is supplied, not a packaged ZIP; actual host installation is untested. See `START-HERE.md` for manual setup and `GUIDE.md` for architecture.

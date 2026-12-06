@@ -9,4 +9,4 @@ This is an integration file, not a personal profile. All paths below are relativ
 
 Canonical procedures live in `.agents/skills/`. Missing optional onboarding fields do not block unrelated work. If a referenced instruction file is unavailable, report it and do not invent rules or take consequential actions based on guessed permissions.
 
-For file ownership and experimental upgrade behavior, see `OWNERSHIP.md` and `UPGRADE.md`. Add personal rules in `resources/personal-rules.md` rather than rewriting the maintained defaults. Customized integration files require review when upstream also changes them.
+Setup and updates are manual; see `START-HERE.md` and `GUIDE.md`. Preserve personal content and back up the private vault before copying or merging template changes. Add personal rules in `resources/personal-rules.md` rather than rewriting the maintained defaults. Customized integration files require review when upstream also changes them.

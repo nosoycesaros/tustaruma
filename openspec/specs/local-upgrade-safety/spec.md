@@ -1,5 +1,7 @@
 # local-upgrade-safety Specification
 
+> Retired on 2026-12-06: the executable updater, builder and automated checks were removed at the owner's request. The requirements below describe the previous prototype, not current capabilities. Setup and updates are now manual.
+
 ## Purpose
 Make experimental local template updates reject incompatible destinations before writes and preserve recoverable original content when apply operations fail.
 

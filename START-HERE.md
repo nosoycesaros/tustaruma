@@ -4,19 +4,9 @@ Tustaruma is a personal Markdown workspace under development toward `0.1.0-beta.
 
 ## 1. Separate template and private vault
 
-If this is already an initialized PRIVATE vault, skip to step 2. Otherwise, keep the trusted downloaded/extracted release as your template source and choose a separate PRIVATE destination for your notes. Never personalize the public template or push your private vault to its public repository.
+If this is already a PRIVATE vault, skip to step 2. Otherwise, keep the trusted blank template as your source and choose a separate empty PRIVATE destination for your notes. Never personalize the public template or push your private vault to its public repository.
 
-For an experimental, disposable baseline-managed trial, use Python 3.10+ from a reviewed blank source checkout (not the initialized vault). Build and check its manifest before initialization:
-
-```sh
-python3 tools/release.py build
-python3 tools/release.py check
-python3 tools/template.py init --vault /path/to/private-vault --source /path/to/template
-```
-
-The destination must be EMPTY. `--source` accepts a trusted local release directory, not a URL. Review the source before executing it. No Python dependencies are required. A downloaded development snapshot already has a manifest and can be checked without rebuilding. See [UPGRADE.md](UPGRADE.md) for update behavior.
-
-You may instead copy the template into a separate private folder using your file manager. This manual path does not record an upgrade baseline; do not initialize over a personalized folder. Keep backups and reconcile future changes manually unless the upgrade guide provides an explicit migration path.
+Copy the workspace files using your file manager, including `.agents/` and any optional application settings you choose. Do not copy `.git/`, `.opencode/` or `openspec/`; these contain repository history and maintainer planning material. No runtime, dependencies, build step or initialization command is needed. Keep private backups and reconcile future changes manually; never copy blank defaults over personal content.
 
 A private folder is not automatically confidential. Check sharing permissions, backup destinations and synchronization settings. `.gitignore` cannot protect personal notes from uploads, history or other applications.
 
@@ -44,7 +34,7 @@ No agent is required. A text editor is enough. Obsidian is optional; inspect bun
 
 Ask: “Read `.agents/skills/second-brain-onboarding/SKILL.md` and help me onboard. Start with my goals and one project. Propose changes before writing.”
 
-Keep maintained rules in `.agents/defaults/AGENTS.md` unchanged where possible. Add personal rules to the user-owned `resources/personal-rules.md`. Root `AGENTS.md` remains a small integration entry point. See [OWNERSHIP.md](OWNERSHIP.md).
+Keep maintained rules in `.agents/defaults/AGENTS.md` unchanged where possible. Add personal rules to the user-owned `resources/personal-rules.md`. Root `AGENTS.md` remains a small integration entry point. Ownership is a manual convention, not a software guarantee.
 
 Or fill these files yourself:
 
@@ -67,7 +57,7 @@ Then try capturing supplied notes or drafting a message. Review the proposal bef
 
 `CLAUDE.md` points to the common rules. `_setup/plugin/` contains optional command and skill adapters; canonical procedures remain in `.agents/skills/`. Plugin loading varies by host and must be checked against the host's current documentation. No installation or product UI behavior is asserted here.
 
-The adapter needs separate access to the private vault, including `.agents/skills/`; a plugin alone cannot provide your context. The development builder rebuilds `_setup/second-brain-plugin.zip` from source; it is not verified by an actual client install and must not be presented as supported beta installation media. Natural-language prompts and direct skill-file reads work without the plugin. Slash commands are conveniences only when the chosen host actually exposes them.
+The adapter needs separate access to the private vault, including `.agents/skills/`; a plugin alone cannot provide your context. Only adapter source is supplied, not a packaged ZIP, and actual client installation is untested. Natural-language prompts and direct skill-file reads work without the plugin. Slash commands are conveniences only when the chosen host actually exposes them.
 
 ## Troubleshooting
 
@@ -78,6 +68,6 @@ The adapter needs separate access to the private vault, including `.agents/skill
 | Inaccessible external source | Supply a redacted local extract, or skip it; no connector is mandatory |
 | Stale status | Label it with its source date; ask for an updated source |
 | Placeholders remain | Complete only what the task needs; do not invent values |
-| Update conflict | Stop and follow UPGRADE.md; do not overwrite personalized files |
+| Update conflict | Stop, back up your vault and merge differences manually; do not overwrite personalized files |
 
-See [GUIDE.md](GUIDE.md) and [_setup/ROUTINES.md](_setup/ROUTINES.md) when you need more structure.
+See [GUIDE.md](GUIDE.md) when you need more structure.

@@ -1,5 +1,7 @@
 # workspace-ownership Specification
 
+> Superseded on 2026-12-06: automated ownership enforcement and its manifest were removed at the owner's request. The requirements below describe the previous prototype. Ownership is now a manual convention, not a software guarantee.
+
 ## Purpose
 Make the ownership of shipped workspace files explicit so users can personalize knowledge without turning every blank seed into upgrade-managed output.
 

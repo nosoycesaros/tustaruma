@@ -19,7 +19,8 @@
 # Upgrade metadata/backups belong only to private vaults
 .template/
 
-# Generated build outputs and Python noise
+# Local tooling/dependency leftovers (not part of the template)
+node_modules/
 dist/
 __pycache__/
 *.py[cod]

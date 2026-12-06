@@ -42,7 +42,7 @@ _setup/                    Optional adapter source and upkeep prompts
 
 ## Start small
 
-Use `START-HERE.md` to create a PRIVATE vault separate from the public template. Baseline-managed initialization uses the empty-destination command documented there and in `UPGRADE.md`. A manual copy is usable but does not record an update baseline.
+Use `START-HERE.md` to create a PRIVATE vault separate from the public template by copying the blank workspace files into an empty folder. Setup and future updates are manual.
 
 Fill a short profile and one goal, then create one project page using the matching template. Remove irrelevant placeholder sections in your private copy. You do not need a manager, team, task tracker, account connector or workstation per interest. Add structure when it reduces repeated explanation.
 
@@ -95,9 +95,9 @@ The owner controls writes. An agent proposes file, section, exact text and sourc
 | Draft without sending | `draft-communication` |
 | Propose durable session learnings | `session-audit` |
 
-All live in `.agents/skills/<name>/SKILL.md`. Plugin files are thin optional adapters, not duplicate sources of truth. A host must be able to read the private vault to use them. The development builder rebuilds the ZIP from source, but actual host installation is untested.
+All live in `.agents/skills/<name>/SKILL.md`. Plugin files are thin optional adapters, not duplicate sources of truth. A host must be able to read the private vault to use them. No packaged ZIP is supplied, and actual host installation is untested.
 
-Nothing runs automatically. `_setup/ROUTINES.md` provides prompts for owner-triggered reviews; scheduling is a separate host-specific choice requiring explicit authorization. Missing integrations do not block local workflows.
+Nothing runs automatically. Ask for reviews when needed; scheduling is a separate host-specific choice requiring explicit authorization. Missing integrations do not block local workflows.
 
 ## Privacy and release boundaries
 
@@ -105,4 +105,4 @@ The public template contains placeholders and generic examples. The personalized
 
 Do not put credentials in the vault. Limit health, financial, relationship and third-party details to what is needed and explicitly approved. Optional professional content may have additional confidentiality obligations.
 
-Development target: `0.1.0-beta.1`, not a released beta. File ownership is explicit: user-owned context/history is seeded once, maintained procedures can update, and integration entry points use conflict guards. See `OWNERSHIP.md`. Licensed under MIT; see `LICENSE`. Read `UPGRADE.md` for safe updates.
+This is a Markdown template under development, not a released beta. Ownership is a manual convention: preserve user-owned context/history, compare maintained procedures, and merge customized integration entries deliberately. Back up the private vault before updates; there is no automated enforcement or rollback. Licensed under MIT; see `LICENSE`.
