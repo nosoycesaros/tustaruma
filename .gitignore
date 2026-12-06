@@ -5,8 +5,8 @@
 
 # OS / tooling noise
 .DS_Store
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
 .trash/
 
 # Personal data that must never reach git history (hiring candidates, compensation)
@@ -25,4 +25,4 @@ dist/
 __pycache__/
 *.py[cod]
 .venv/
-.obsidian/plugins/
+**/.obsidian/plugins/

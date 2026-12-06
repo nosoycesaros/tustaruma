@@ -1,50 +1,63 @@
 # Tustaruma
 
-A personal, agent-neutral second brain built from Markdown files: your life, career, learning and projects, with optional professional workflows.
+A personal, agent-neutral second brain built from Markdown files: life, career, learning, and projects, with optional professional workflows.
 
-**Markdown template under development, not a released beta.** No executable tooling, automated checks, CLI or installers are included. Licensed under MIT; see [LICENSE](LICENSE).
+**Public development repository, not a private vault or a released beta.** The copyable blank vault lives in [`template/`](template/). There is no executable CLI, installer, updater, application build, or automated runtime test suite. Licensed under [MIT](LICENSE).
 
-Use a text editor, an optional Obsidian vault, or any agent that can read and write local files. No plugin, account, connector, scheduler or employer-specific service is required. An optional Claude adapter is included as source, not as the core workflow.
+## Create a private vault
 
-## Start with a private vault
+1. Choose a separate empty private directory outside this checkout.
+2. Copy the **contents of `template/`**, including hidden directories such as `.agents/` and `.obsidian/`, into that destination. Do not copy the repository root or nest the payload in an extra `template/` directory.
+3. Before opening the destination with an agent, follow the copied `START-HERE.md` to rename the root and scoped `AGENTS.md.template` files to `AGENTS.md`, and root `CLAUDE.md.template` to `CLAUDE.md`, in that destination only. See the [setup guide](template/START-HERE.md) and [vault architecture](template/GUIDE.md) here before copying if useful.
 
-The downloaded template is public material. Your personalized vault is PRIVATE. Keep them in separate directories, and never submit your filled-in vault as a template contribution. `.gitignore` is not a privacy boundary: it does not make notes confidential, remove history or prevent sharing, synchronization or agent access.
+The complete payload includes all seven canonical vault skills, maintained defaults, optional Obsidian settings, optional Claude adapter source, and its own license. A text editor is enough; no runtime, dependencies, plugin, account, CLI, or build step is required. Copying optional integrations does not install or enable them.
 
-Start with [START-HERE.md](START-HERE.md). If this is already a private vault, continue with personalization there.
+Do not personalize the public template or copy blank files over an existing private vault. Keep private notes and backups separate from this source, and never submit a filled-in vault as a contribution. `.gitignore` is not confidentiality or access control and does not erase shared history.
 
-Copy the blank workspace files into a separate empty private folder using your file manager, including `.agents/` and any optional settings you want. Do not copy `.git/`, `.opencode/` or `openspec/`; these contain repository history and maintainer planning material. No runtime, dependencies or build step are needed.
+## Repository layout
 
-## What lives where
+| Location | Role |
+|---|---|
+| [`AGENTS.md`](AGENTS.md), [`CLAUDE.md`](CLAUDE.md) | Contributor instructions and optional host entry |
+| [`template/`](template/) | Complete blank-vault source; instruction sources use `.md.template` until copied |
+| [`template/AGENTS.md.template`](template/AGENTS.md.template), [`template/CLAUDE.md.template`](template/CLAUDE.md.template) | Canonical vault rules and thin Claude pointer; not contributor instructions |
+| [`template/.agents/skills/`](template/.agents/skills/) | Seven canonical personal-vault workflows |
+| [`template/_setup/plugin/`](template/_setup/plugin/) | Optional Claude adapter source; installation is untested |
+| [`.agents/skills/`](.agents/skills/) | Maintainer OpenSpec workflows, separate from the vault skill bundle |
+| [`openspec/`](openspec/) | Maintainer specifications and change artifacts |
+| [`docs/cli-roadmap.md`](docs/cli-roadmap.md) | Future creation-only CLI contract; no implementation |
+| [`LICENSE`](LICENSE) | Repository license; identical copy included in the payload |
 
-| Layer | Location | Purpose |
-|---|---|---|
-| Rules | `AGENTS.md` → `.agents/defaults/AGENTS.md` | Small integration entry point and maintained defaults |
-| Personal rules | `resources/personal-rules.md` | Owner-specific preferences, seeded once and never replaced by upgrades |
-| Personal context | `resources/` | Identity, voice and working preferences |
-| Knowledge | `wiki/` | Dated facts, goals, relationships and project summaries |
-| Working history | `MEMORY.md` files | Decisions, notes and actions |
-| Focused workflows | `workstations/` | Task-specific rules and references |
-| Portable skills | `.agents/skills/` | Canonical procedures readable by any file-capable agent |
+The vault layout, prompts, knowledge schema, and approval boundaries are documented in its own [README](template/README.md), [guide](template/GUIDE.md), and [schema](template/wiki/SCHEMA.md). Paths inside those files are vault-relative, not repository-relative.
 
-See [GUIDE.md](GUIDE.md) for architecture and [wiki/SCHEMA.md](wiki/SCHEMA.md) for page conventions.
+## Contributing
 
-## Everyday prompts
+Read [AGENTS.md](AGENTS.md) and the relevant OpenSpec change first. Keep template seeds blank and generic; preserve the vault's privacy, approval, personal-rule, and optional-integration boundaries. Template instruction files describe the behavior being shipped, not a contributor's identity or onboarding state.
 
-- “Help me set up this private vault using the onboarding skill.”
-- “What is my next step on the home project? Show the source and its date.”
-- “Capture these notes; propose the files and exact text before writing.”
-- “Draft a message to a friend using my voice. Do not send it.”
-- “Audit this session for anything worth keeping.”
-- “Review stale project pages. Report first; do not change files.”
+### Manual verification checklist
 
-Agents propose changes for approval. They do not monitor accounts, refresh pages or run on a schedule by default. Local notes and pasted material are sufficient; external access is opt-in and limited to the requested task.
+There is no persistent automated payload/runtime test suite. For template changes:
 
-## Updates
+1. Compare the payload inventory and unchanged seed bytes against the pre-change inventory. Keep `.git/`, root maintainer `.agents/skills/`, `openspec/`, repository-only docs, and implementation tooling outside the payload. Only the seven personal-vault workflows belong in `template/.agents/skills/`.
+2. Confirm `.agents/skills/` in the payload contains `SKILL.md` for `draft-communication`, `meeting-notes-ingest`, `second-brain-onboarding`, `second-brain-scaffold`, `second-brain-workspace`, `session-audit`, and `wiki-refresh`. Check their bundled rules/resources and each optional adapter's private-vault-relative delegation.
+3. Check repository-root `CLAUDE.md` routes to contributor `AGENTS.md`. Confirm no active `AGENTS.md` or `CLAUDE.md` remains anywhere in `template/`: its canonical root rules, thin Claude pointer, and scoped communications rules use `.md.template`. After destination renames, the vault's `CLAUDE.md` must route to its adjacent `AGENTS.md`, which contains maintained rules and reads personal rules without a second defaults file.
+4. Follow local Markdown links and required instruction/skill references from their appropriate roots. Distinguish intentional template placeholders and future pages from broken existing targets.
+5. Copy the entire payload, including hidden directories, into a fresh disposable directory outside the checkout. First compare relative file inventories and bytes; then perform the three destination-only renames in `START-HERE.md` and verify the mapped inventory and unchanged bytes. Inspect its entry points and skill references without relying on parent repository files. Do not personalize it or install integrations.
+6. Confirm the repository and payload licenses are identical, then check whitespace:
 
-Updates are manual. Back up your private vault, compare the incoming template with your files, and copy or merge only the maintained changes you choose. Never replace personal content with blank defaults or recreate optional pages you deleted. Merge customized instructions deliberately. There is no automated ownership enforcement or rollback.
+   ```sh
+   cmp LICENSE template/LICENSE
+   git diff --check
+   ```
 
-## Privacy and optional integrations
+   Git's diff check does not inspect untracked files; review new files separately as well.
 
-Use local files first. Before allowing an agent or synchronization service access, review what data it can read, where it sends data, and its retention settings. Do not store credentials in notes. Minimize sensitive personal data and information about other people. Professional use is optional and must respect the applicable confidentiality rules.
+7. When working on an OpenSpec change and the OpenSpec CLI is available, run `openspec validate <change-name> --strict` with the actual change name. Spec validation is not runtime or host-installation testing.
 
-The optional Claude adapter source in `_setup/plugin/` requires access to the private vault and its canonical `.agents/skills/` files. It is not self-contained. No packaged ZIP is supplied, and actual client installation has not been tested.
+Report actual checks and limitations. Do not claim a CLI invocation, automated suite, or client installation was tested when it was not.
+
+## Creation and updates
+
+Creation is manual today. A future CLI is planned for **creation only**, using the complete bundled template in a separate new or empty destination; it is not implemented or released. See the [CLI roadmap](docs/cli-roadmap.md) for the contract and deferred implementation decisions.
+
+Existing private-vault updates remain manual: back up the vault, compare maintained changes, and merge only what you choose. Never overwrite personal content with blank seeds or silently recreate removed optional pages. The existing `workspace-ownership` and `local-upgrade-safety` specifications have explicit superseded/retired notices and do not describe available updater tooling.

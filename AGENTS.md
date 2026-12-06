@@ -1,12 +1,32 @@
-# Tustaruma workspace entry point
+# Tustaruma contributor instructions
 
-This is an integration file, not a personal profile. All paths below are relative to this vault root.
+## Repository purpose
 
-1. Read `.agents/defaults/AGENTS.md` for maintained workspace rules, context routing and permission boundaries.
-2. Read `resources/personal-rules.md` for the owner's explicit preferences and local rules, then the scoped context identified by the defaults.
-3. Follow the owner's current task instructions. Personal preferences can specialize workflows but do not grant permission to publish, send, install, or access accounts.
-4. Keep identity, knowledge and history in their user-owned files. Do not collect personal data into the public template checkout.
+This is the public development source for Tustaruma, a Markdown personal-vault template. It is not the owner's private vault. Do not collect personal information into this checkout or run vault onboarding here.
 
-Canonical procedures live in `.agents/skills/`. Missing optional onboarding fields do not block unrelated work. If a referenced instruction file is unavailable, report it and do not invent rules or take consequential actions based on guessed permissions.
+## Layout and context
 
-Setup and updates are manual; see `START-HERE.md` and `GUIDE.md`. Preserve personal content and back up the private vault before copying or merging template changes. Add personal rules in `resources/personal-rules.md` rather than rewriting the maintained defaults. Customized integration files require review when upstream also changes them.
+- `template/` is the complete blank-vault source, including hidden directories, canonical skills, optional adapter source, and its own license. Manual creation copies its contents and renames the instruction sources in the private destination as described in `template/START-HERE.md`.
+- `template/AGENTS.md.template` is the single canonical source of maintained vault rules; `template/CLAUDE.md.template` delegates to the installed `AGENTS.md`. Scoped instructions also use `AGENTS.md.template`. These non-active source names avoid automatic instruction discovery during development. Read them when editing shipped behavior; do not adopt template profiles, memory, personal rules, or onboarding state as contributor context.
+- Root `.agents/skills/` contains maintainer OpenSpec workflows, not distributable personal-vault skills. The separate `template/.agents/skills/` contains the seven vault workflows.
+- `openspec/` contains project specifications and change artifacts. Read the relevant active change before implementing its tasks. The `workspace-ownership` and `local-upgrade-safety` specs are explicitly superseded/retired historical material, not current executable capabilities.
+- Root `README.md` is contributor and distribution guidance; vault-facing setup and architecture live in `template/START-HERE.md` and `template/GUIDE.md`.
+- [docs/cli-roadmap.md](docs/cli-roadmap.md) defines future creation-only CLI work.
+
+## Editing boundaries
+
+Keep the public template blank and generic. Preserve user-owned seeds, privacy and approval boundaries, canonical skill names, and the maintained-rules/personal-rules separation. Do not move, overwrite, or personalize any external private vault as part of repository work.
+
+Paths inside shipped vault instructions, skills, and wiki links resolve from the vault root after copying. Do not prefix those internal references with the repository's payload directory. Keep maintainer files out of the payload and avoid duplicate canonical skill sources.
+
+Follow the user's authorized scope. Do not send, publish, install, access accounts, or schedule tasks without separate task-specific authorization. Instructions describe intended agent behavior, not technical access enforcement.
+
+## Verification
+
+Follow the manual verification checklist in root `README.md`: check payload inventory, all seven skills and adapter references, both instruction contexts, links, license equality, and an isolated copy including hidden files. Run `git diff --check`; for an OpenSpec change, run `openspec validate <change-name> --strict` when the CLI is available.
+
+Report the checks actually run and their limits. There is no application build or automated runtime test suite; do not invent commands or equate spec validation with payload/runtime testing.
+
+## Current status
+
+No executable CLI, installer, or updater is included. Creation and updates are manual. The future CLI is creation-only; do not restore retired upgrade tooling or introduce a CLI implementation without a separately scoped change.
