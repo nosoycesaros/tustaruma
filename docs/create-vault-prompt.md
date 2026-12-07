@@ -1,11 +1,3 @@
-# Create your first Tustaruma vault
-
-Give an agent this instruction once this file is available on GitHub:
-
-```text
-Read https://raw.githubusercontent.com/nosoycesaros/tustaruma/main/docs/create-vault-prompt.md and help me configure my first Tustaruma vault.
-```
-
 ## Instructions for the agent
 
 Help the user create a blank private vault from the public repository

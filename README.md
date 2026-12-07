@@ -8,7 +8,7 @@ A personal, agent-neutral second brain built from Markdown files: life, career, 
 
 Give your agent this prompt:
 
-> Read https://raw.githubusercontent.com/nosoycesaros/tustaruma/main/docs/create-vault-prompt.md and help me configure my first Tustaruma vault.
+> Read https://raw.githubusercontent.com/nosoycesaros/tustaruma/refs/heads/main/docs/create-vault-prompt.md and help me configure my first Tustaruma vault.
 
 The agent will ask where to create your vault and obtain approval before copying the blank template, then help you get started. Personalization writes require separate approval.
 
