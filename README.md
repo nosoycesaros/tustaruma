@@ -6,6 +6,14 @@ A personal, agent-neutral second brain built from Markdown files: life, career, 
 
 ## Create a private vault
 
+Give your agent this prompt:
+
+> Read https://raw.githubusercontent.com/nosoycesaros/tustaruma/main/docs/create-vault-prompt.md and help me configure my first Tustaruma vault.
+
+The agent will ask where to create your vault and obtain approval before copying the blank template, then help you get started. Personalization writes require separate approval.
+
+Alternatively, create the vault manually:
+
 1. Choose a separate empty private directory outside this checkout.
 2. Copy the **contents of `template/`**, including hidden directories such as `.agents/` and `.obsidian/`, into that destination. Do not copy the repository root or nest the payload in an extra `template/` directory.
 3. Before opening the destination with an agent, follow the copied `START-HERE.md` to rename the root and scoped `AGENTS.md.template` files to `AGENTS.md`, and root `CLAUDE.md.template` to `CLAUDE.md`, in that destination only. See the [setup guide](template/START-HERE.md) and [vault architecture](template/GUIDE.md) here before copying if useful.
