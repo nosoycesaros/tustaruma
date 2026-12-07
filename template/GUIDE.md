@@ -45,9 +45,11 @@ Use [START-HERE.md](START-HERE.md) to create a PRIVATE vault separate from the p
 
 Setup and future updates are manual. No runtime, CLI or build step is required. Copied optional application settings and adapters are not automatically installed or enabled.
 
-Fill a short profile and one goal, then create one project page using the matching template. Remove irrelevant placeholder sections in your private copy. You do not need a manager, team, task tracker, account connector or workstation per interest. Add structure when it reduces repeated explanation.
+Get a useful next action or draft from supplied context first if you like; no saved profile or project page is needed for ordinary help. Optionally establish short profile/voice preferences, usual project types and working habits, then select one useful project. Remove irrelevant placeholder sections in your private copy. You do not need a manager, team, task tracker, account connector or workstation per interest. Add structure when it reduces repeated explanation.
 
-Onboarding can run through `.agents/skills/second-brain-onboarding/SKILL.md` with any file-capable agent, or you can edit by hand. Optional writing samples should be redacted. Skip fields that are unnecessary or too sensitive.
+Onboarding can run through `.agents/skills/tustaruma-onboarding/SKILL.md` with any file-capable agent, or you can edit by hand. It asks one focused question at a time by default and reuses relevant existing answers. You can skip, accept generic defaults, pause or switch to a task. Optional voice illustrations and redacted writing samples are not prerequisites; only stated/selected preferences become proposed personal context.
+
+Profile and voice belong in `resources/me.md` and `resources/voice-principles.md`; recurring work and habits belong in `resources/ways-of-working.md`. For relevant projects, `wiki/systems/systems-of-record.md` maps authoritative locations and optional dated access results. Approve an enumerated set of minimal read checks using existing tools/access, or defer them. Onboarding never initiates authentication or installs/configures connections. Read consent is separate from saving results; neither successful access nor a local summary proves externally current status.
 
 ## Facts, history and rules
 
@@ -88,17 +90,33 @@ The owner controls writes. An agent proposes file, section, exact text and sourc
 
 | Need | Canonical skill |
 |---|---|
-| Navigate and answer | `second-brain-workspace` |
-| Personalize | `second-brain-onboarding` |
-| Create or close a project/workstation | `second-brain-scaffold` |
-| Capture supplied notes | `meeting-notes-ingest` |
-| Review freshness and consistency | `wiki-refresh` |
-| Draft without sending | `draft-communication` |
-| Propose durable session learnings | `session-audit` |
+| Navigate and answer | `tustaruma-workspace` |
+| Personalize | `tustaruma-onboarding` |
+| Create or close a project/workstation | `tustaruma-scaffold` |
+| Capture supplied notes | `tustaruma-meeting-notes-ingest` |
+| Review freshness and consistency | `tustaruma-wiki-refresh` |
+| Draft without sending | `tustaruma-draft-communication` |
+| Propose durable session learnings | `tustaruma-session-audit` |
 
 All live in `.agents/skills/<name>/SKILL.md`. Plugin files are thin optional adapters, not duplicate sources of truth. A host must be able to read the private vault to use them. No packaged ZIP is supplied, and actual host installation is untested.
 
 Nothing runs automatically. Ask for reviews when needed; scheduling is a separate host-specific choice requiring explicit authorization. Missing integrations do not block local workflows.
+
+## Manually adopt renamed skills
+
+Older copies used the names below. In an existing private vault, back up first, compare your customized procedures and adapters with the new sources, then manually reconcile directory names, frontmatter and references. Stop on collisions; do not overwrite personal content or copy blank resource seeds over filled-in files. This is a naming map, not an automatic migration or a second set of canonical procedures.
+
+| Old skill name | Current skill name |
+|---|---|
+| `second-brain-workspace` | `tustaruma-workspace` |
+| `second-brain-onboarding` | `tustaruma-onboarding` |
+| `second-brain-scaffold` | `tustaruma-scaffold` |
+| `meeting-notes-ingest` | `tustaruma-meeting-notes-ingest` |
+| `wiki-refresh` | `tustaruma-wiki-refresh` |
+| `draft-communication` | `tustaruma-draft-communication` |
+| `session-audit` | `tustaruma-session-audit` |
+
+The map applies to `.agents/skills/` and optional `_setup/plugin/skills/`. Update your saved prompts and optional command delegation as needed; optional command filenames such as `onboard.md` remain unchanged. No updater is supplied and no external private vault is modified by this source change.
 
 ## Privacy and release boundaries
 

@@ -39,11 +39,12 @@ Repository-root `AGENTS.md` SHALL identify the checkout as Tustaruma's public de
 
 ### Requirement: Context-correct host entry points
 
-Repository-root `CLAUDE.md` SHALL route to adjacent contributor `AGENTS.md`. The vault host source SHALL be `template/CLAUDE.md.template`, renamed to `CLAUDE.md` only in the private destination, and SHALL route to that vault's adjacent `AGENTS.md`. It SHALL be a thin pointer, not a duplicate common-rules source. Each host entry point MUST NOT depend on the other context or grant additional permissions.
+Contributor context SHALL reside in repository-root `AGENTS.md`; development MUST NOT require a root `CLAUDE.md`. The vault host source SHALL be `template/CLAUDE.md.template`, renamed to `CLAUDE.md` only in the private destination, and SHALL route to that vault's adjacent `AGENTS.md`. It SHALL be a thin pointer, not a duplicate common-rules source. Host entry points MUST NOT depend on the other context or grant additional permissions.
 
-#### Scenario: Open the repository with a Claude-compatible host
-- **WHEN** the host reads repository-root `CLAUDE.md`
-- **THEN** it is routed to contributor instructions at repository-root `AGENTS.md`
+#### Scenario: Develop without a root Claude entry point
+- **WHEN** a contributor or agent consults development instructions
+- **THEN** repository-root `AGENTS.md` supplies contributor context
+- **AND** absence of repository-root `CLAUDE.md` is not a verification failure or a reason to create one
 
 #### Scenario: Open a copied vault with a Claude-compatible host
 - **WHEN** the host reads the copied vault's `CLAUDE.md`

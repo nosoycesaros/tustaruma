@@ -8,7 +8,7 @@ updated: "{{YYYY-MM-DD}}"
 
 # {{Preferred name}}
 
-Fill only what is useful in your PRIVATE vault. Skipped fields are unknown, not setup failures. Do not collect this information into the public template.
+Fill only what is useful in your PRIVATE vault. A short current focus and relevant boundaries are enough to start; name and other optional fields can remain unspecified. Skipped fields are unknown, not setup failures, and do not block ordinary help. Do not collect this information into the public template.
 
 ## Current focus
 

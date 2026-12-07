@@ -9,7 +9,7 @@ The initial CLI will create a new blank private vault from a complete **bundled 
 The result must have the payload's existing relative layout directly at the destination root, including:
 
 - `AGENTS.md`, `CLAUDE.md`, `MEMORY.md`, vault documentation, and `LICENSE`.
-- Maintained rules in root `AGENTS.md` and all seven canonical skills under `.agents/skills/`: `draft-communication`, `meeting-notes-ingest`, `second-brain-onboarding`, `second-brain-scaffold`, `second-brain-workspace`, `session-audit`, and `wiki-refresh`.
+- Maintained rules in root `AGENTS.md` and all seven canonical skills under `.agents/skills/`: `tustaruma-draft-communication`, `tustaruma-meeting-notes-ingest`, `tustaruma-onboarding`, `tustaruma-scaffold`, `tustaruma-workspace`, `tustaruma-session-audit`, and `tustaruma-wiki-refresh`.
 - `resources/`, `wiki/`, and `workstations/`, with blank seeds and vault-relative references preserved.
 - Hidden files/directories, including `.agents/` and optional `.obsidian/` settings.
 - Optional Claude adapter source under `_setup/plugin/`, still delegating to the selected private vault's canonical skills.

@@ -18,7 +18,7 @@ Do not personalize the public template or copy blank files over an existing priv
 
 | Location | Role |
 |---|---|
-| [`AGENTS.md`](AGENTS.md), [`CLAUDE.md`](CLAUDE.md) | Contributor instructions and optional host entry |
+| [`AGENTS.md`](AGENTS.md) | Contributor instructions; no root `CLAUDE.md` is required for development |
 | [`template/`](template/) | Complete blank-vault source; instruction sources use `.md.template` until copied |
 | [`template/AGENTS.md.template`](template/AGENTS.md.template), [`template/CLAUDE.md.template`](template/CLAUDE.md.template) | Canonical vault rules and thin Claude pointer; not contributor instructions |
 | [`template/.agents/skills/`](template/.agents/skills/) | Seven canonical personal-vault workflows |
@@ -39,8 +39,8 @@ Read [AGENTS.md](AGENTS.md) and the relevant OpenSpec change first. Keep templat
 There is no persistent automated payload/runtime test suite. For template changes:
 
 1. Compare the payload inventory and unchanged seed bytes against the pre-change inventory. Keep `.git/`, root maintainer `.agents/skills/`, `openspec/`, repository-only docs, and implementation tooling outside the payload. Only the seven personal-vault workflows belong in `template/.agents/skills/`.
-2. Confirm `.agents/skills/` in the payload contains `SKILL.md` for `draft-communication`, `meeting-notes-ingest`, `second-brain-onboarding`, `second-brain-scaffold`, `second-brain-workspace`, `session-audit`, and `wiki-refresh`. Check their bundled rules/resources and each optional adapter's private-vault-relative delegation.
-3. Check repository-root `CLAUDE.md` routes to contributor `AGENTS.md`. Confirm no active `AGENTS.md` or `CLAUDE.md` remains anywhere in `template/`: its canonical root rules, thin Claude pointer, and scoped communications rules use `.md.template`. After destination renames, the vault's `CLAUDE.md` must route to its adjacent `AGENTS.md`, which contains maintained rules and reads personal rules without a second defaults file.
+2. Confirm `.agents/skills/` in the payload contains `SKILL.md` for `tustaruma-draft-communication`, `tustaruma-meeting-notes-ingest`, `tustaruma-onboarding`, `tustaruma-scaffold`, `tustaruma-workspace`, `tustaruma-session-audit`, and `tustaruma-wiki-refresh`. Check matching directory/frontmatter names, their bundled rules/resources and each optional adapter's private-vault-relative delegation.
+3. Check repository-root `AGENTS.md` provides contributor context; no root `CLAUDE.md` is required for development. Confirm no active `AGENTS.md` or `CLAUDE.md` remains anywhere in `template/`: its canonical root rules, thin Claude pointer, and scoped communications rules use `.md.template`. After destination renames, the vault's `CLAUDE.md` must route to its adjacent `AGENTS.md`, which contains maintained rules and reads personal rules without a second defaults file.
 4. Follow local Markdown links and required instruction/skill references from their appropriate roots. Distinguish intentional template placeholders and future pages from broken existing targets.
 5. Copy the entire payload, including hidden directories, into a fresh disposable directory outside the checkout. First compare relative file inventories and bytes; then perform the three destination-only renames in `START-HERE.md` and verify the mapped inventory and unchanged bytes. Inspect its entry points and skill references without relying on parent repository files. Do not personalize it or install integrations.
 6. Confirm the repository and payload licenses are identical, then check whitespace:

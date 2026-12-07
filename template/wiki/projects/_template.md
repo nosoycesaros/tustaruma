@@ -2,8 +2,8 @@
 type: wiki-project
 title: "{{Project name}}"
 tags: [project]
-status: active
-as_of: "{{YYYY-MM-DD}}"
+status: "{{Established status, or omit if unknown}}"
+as_of: "{{Actual verification date, or omit if unverified}}"
 updated: "{{YYYY-MM-DD}}"
 sources: []
 ---
@@ -16,7 +16,7 @@ sources: []
 
 ## Current state
 
-> Verified as of {{YYYY-MM-DD}} from {{source}}; do not imply live status.
+{{Attribute owner-reported context to the owner. Label external status unverified unless checked against its stated source. Only include a verified-as-of statement and as_of date for information actually verified; do not imply live status. If status is unknown, omit the status field and say so here.}}
 
 {{Known state, target or milestone if relevant.}}
 
@@ -37,4 +37,4 @@ sources: []
 
 ## Sources and working history
 
-{{Local sources first. Link an actual project MEMORY log only if useful and created. External systems and technical dependencies are optional.}}
+{{Attribute the local or supplied evidence used above. For relevant external authority/access details, link to wiki/systems/systems-of-record or an actual dedicated source page instead of duplicating identifier tables; a local summary does not supersede that authority. Link an actual project MEMORY log only if useful and created. External systems and technical dependencies are optional.}}

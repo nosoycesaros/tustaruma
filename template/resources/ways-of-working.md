@@ -10,21 +10,21 @@ updated: "{{YYYY-MM-DD}}"
 
 ## Personal workflow
 
-{{How you capture notes, choose next actions and review priorities. No recurring schedule is assumed.}}
+{{Optional: how you capture notes, choose next actions and review priorities. Reuse existing habits; no recurring schedule is assumed. Skip what does not help the current task.}}
 
 ## Areas and projects
 
-{{Optional: how you separate life, study, creative work and career projects. Use links to actual pages.}}
+{{Optional: the kinds of projects you usually handle and any ongoing areas. Start with one useful project; do not create a page for every interest. Use links to actual pages only.}}
 
 ## Sources and access
 
 Local Markdown is enough. An external service is optional; no connector is mandatory.
 
-| Source or tool | What it holds | Access explicitly enabled | Limits |
-|---|---|---|---|
-| Local vault | Notes, goals and project context | Selected local files | PRIVATE; no publication by default |
+The selected local vault holds notes, goals and project context. Access is limited to the files granted for the task; the vault is PRIVATE with no publication by default.
 
-Add external sources only when chosen. Record pointers in [[wiki/systems/systems-of-record]]. Do not list hypothetical account access as configured.
+{{Optional: which chosen tools fit your capture, planning or review habits. This is a workflow description, not an access inventory.}}
+
+Record source locations, authority and optional resource-level access results only in [[wiki/systems/systems-of-record]]. Link there from project pages rather than duplicating inventories. Do not list hypothetical account access as configured or imply that a successful access check verifies current project status.
 
 ## Working agreements
 

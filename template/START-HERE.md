@@ -42,28 +42,35 @@ Ask: “Read AGENTS.md and tell me which private vault directory you can access.
 
 No agent is required. A text editor is enough. Obsidian is optional; inspect bundled application settings and plugins before enabling them.
 
-## 3. Personalize the minimum
+## 3. Get useful help, then personalize as needed
 
-Ask: “Read `.agents/skills/second-brain-onboarding/SKILL.md` and help me onboard. Start with my goals and one project. Propose changes before writing.”
+Ask: “Read `.agents/skills/tustaruma-onboarding/SKILL.md` and help me get started. Ask one focused question at a time, reuse what I have already shared, and help me get a useful next action or draft early. Offer a short profile and voice setup, then my usual projects and working habits. I can skip, use existing defaults, pause or go straight to a task. Propose exact changes before saving anything.”
+
+No questionnaire must be completed to use the vault. Voice examples are optional illustrations; you do not need private writing samples. Start with one useful project or goal rather than documenting everything you do.
+
+If a project uses Jira, Notion, Confluence or another source, optionally map **where its information lives and which source governs what**. A URL is not access permission. You can explicitly approve minimal read checks for a listed set of resources using already available tools/access, or defer them. No authentication, account/connector setup or installation happens during onboarding. Access success is resource-specific, not proof of current project status; saving locations/results needs your approval too.
 
 Keep maintained rules in root `AGENTS.md` unchanged where possible. It contains both the common rules and context routing; there is no separate defaults layer. Add personal rules to the user-owned `resources/personal-rules.md`. Ownership is a manual convention, not a software guarantee.
 
-Or fill these files yourself:
+If you prefer manual editing, use only the destinations you need:
 
-1. `resources/me.md`: preferred name, interests, current focus and boundaries. Career context is optional.
-2. `wiki/role/priorities.md`: a few personal or career goals and next steps.
-3. `resources/voice-principles.md`: how you want drafts to sound. Redacted writing samples are optional.
-4. `resources/ways-of-working.md`: your local workflow and any explicitly enabled external sources.
-5. One page copied from `wiki/projects/_template.md`; replace applicable placeholders and remove unused sections in the private copy.
-6. Add the page to `wiki/index.md` and record approved changes in `wiki/log.md`.
+1. `resources/me.md` and `resources/voice-principles.md`: short focus/boundaries and writing preferences. Name, career context and voice calibration are optional; generic defaults can be used without asserting personal traits.
+2. `resources/ways-of-working.md`: usual project types and how you capture notes, track actions or review work. No schedule is assumed.
+3. `wiki/role/priorities.md` and one page from `wiki/projects/_template.md`: one useful goal/project and next action. Drop unused sections; attribute owner-reported context and do not inherit status or verification dates from placeholders.
+4. `wiki/systems/systems-of-record.md`, only if useful: specific source locations, authority and optional resource-level access results. Link here from projects rather than duplicating inventories.
+5. Add new wiki pages to `wiki/index.md` and record approved wiki batches in `wiki/log.md`.
 
 After you confirm the minimal setup, approve setting `onboarding_confirmed: true` in `resources/setup-state.md`. This explicit flag, not placeholder detection, records onboarding completion. A false or absent flag does not block ordinary tasks. Skipping optional profile fields does not block use. Placeholders are not facts. Do not paste secrets, private conversations or employer-confidential material just to complete onboarding.
 
-## 4. Try a local task
+## 4. Try a local task whenever you are ready
 
-“From my project page, suggest one next action. Cite the file and its verification date.”
+You can do this before saving setup or checking external access:
 
-Then try capturing supplied notes or drafting a message. Review the proposal before approving local writes. Drafting does not authorize sending.
+“From the project context I supplied, suggest one next action. Make no changes.”
+
+If a project page already exists: “Suggest one next action from this page. Cite the file and its verification date, or state that its status is unverified.”
+
+Then try capturing supplied notes or drafting a message. Review proposals before approving local writes. Drafting does not authorize saving or sending.
 
 ## Optional Claude adapter
 

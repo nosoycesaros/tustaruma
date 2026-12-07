@@ -43,7 +43,7 @@ For “remember this,” propose the destination and wording unless the owner ha
 | Where information lives | `wiki/systems/systems-of-record.md` | Relevant system or board page |
 | History and decisions | Linked project or workstation `MEMORY.md` | Root memory for cross-area events |
 | Drafting | `resources/voice-principles.md`, `workstations/communications/AGENTS.md` | Relevant facts and audience style |
-| New project, area workflow or workstation | `.agents/skills/second-brain-scaffold/SKILL.md` | `wiki/SCHEMA.md` |
+| New project, area workflow or workstation | `.agents/skills/tustaruma-scaffold/SKILL.md` | `wiki/SCHEMA.md` |
 | Cross-area question | `wiki/index.md` | Only relevant pages, not entire folders |
 
 `wiki/index.md` is navigation, not evidence. Cite the actual page and verification date when answering status questions. Read `wiki/SCHEMA.md` before wiki writes. Set `updated` to the actual edit date on edited wiki/resource pages; change `as_of` only after actual current-state verification.
@@ -86,7 +86,7 @@ Use path-qualified `[[wikilinks]]` for real related entities that have pages; do
 
 ## Portable workflows
 
-Read `.agents/skills/<name>/SKILL.md` directly; discovery or plugin support is not required. Canonical skills: `second-brain-workspace`, `second-brain-onboarding`, `second-brain-scaffold`, `meeting-notes-ingest`, `wiki-refresh`, `draft-communication`, `session-audit`.
+Read `.agents/skills/<name>/SKILL.md` directly; discovery or plugin support is not required. Canonical skills: `tustaruma-workspace`, `tustaruma-onboarding`, `tustaruma-scaffold`, `tustaruma-meeting-notes-ingest`, `tustaruma-wiki-refresh`, `tustaruma-draft-communication`, `tustaruma-session-audit`.
 
 The optional Claude plugin is only an adapter and requires access to these files in the private vault. Only adapter source is supplied, not a packaged ZIP; actual host installation is untested. See `START-HERE.md` for manual setup and `GUIDE.md` for architecture.
 

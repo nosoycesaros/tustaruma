@@ -22,7 +22,7 @@ The wiki is the dated, compiled view of the owner's life, career, learning and p
 
 Every tracked project has `wiki/projects/<name>.md`: purpose, dated current state, next actions, blockers, decisions and sources. A project MEMORY log is optional when separate history helps, including solo learning or experiments. Project AGENTS is optional and contains only specific rules. Artifacts belong in the nearest `resources/` folder.
 
-Do not duplicate external task statuses in MEMORY. Local task lists may be canonical. A wiki summary of an external task records the source and `as_of`, not a promise of live synchronization.
+Do not duplicate external task statuses in MEMORY. Local task lists may be canonical. A wiki summary of an external task records the source and `as_of` only for actually verified state; otherwise label it unverified. Neither form promises live synchronization.
 
 Closing or pausing means an approved status/outcome update, not deletion. Keep the wiki page and index history. Moving a working folder into `_archive/` is optional and separately authorized; preserve contents and repair links.
 
@@ -60,7 +60,7 @@ sources: []
 ---
 ```
 
-This is an illustrative schema example, not a seeded fact. Replace dates with real dates in private pages. Set `updated` to the actual edit date on edited wiki/resource pages; `as_of` is when the Current state was actually verified. Project and area pages use both. Status values: `active`, `blocked`, `paused`, `done`, `cancelled`. Do not advance verification dates for formatting, passive reads or unverified historical notes.
+This is an illustrative schema example, not a seeded fact. Set `updated` to the actual edit date on edited wiki/resource pages. Project and area pages include `as_of` only when the stated current information was actually verified against an identified source; otherwise omit it and explicitly label the state unverified. Owner confirmation can establish local goals or preferences without verifying external status. Status values, when established: `active`, `blocked`, `paused`, `done`, `cancelled`; omit unknown status rather than inheriting the example's `active`. Do not advance verification dates for formatting, passive reads, access checks or unverified historical notes.
 
 Local-canonical is the default. Optional source metadata describes an actual source relationship:
 

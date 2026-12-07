@@ -8,7 +8,7 @@ updated: "{{YYYY-MM-DD}}"
 
 # Voice principles
 
-Read before drafting on the owner's behalf. These are editable defaults, not inferred personality traits. Writing samples are optional; redact names, contact details, secrets and sensitive third-party content before supplying them. Never require private messages to personalize this file.
+Read before drafting on the owner's behalf. These are editable generic defaults, not confirmed personal preferences or inferred personality traits. Use them as-is if desired; save refinements only when the owner states/selects them and approves the exact edit. Optional synthetic draft comparisons are illustrations, not a required exercise. Writing samples are optional; redact names, contact details, secrets and sensitive third-party content before supplying them. Never require private messages to personalize this file.
 
 ## Tone
 
@@ -20,6 +20,8 @@ Read before drafting on the owner's behalf. These are editable defaults, not inf
 ## Audience
 
 Personal notes can be warmer and less structured than professional updates. Technical explanations may need reasoning and evidence. Do not force a status-report format or call to action into every message. See [[workstations/communications/resources/styles]].
+
+An audience-specific choice or one-off correction does not automatically replace general voice. Clarify material conflicts with saved preferences before proposing a durable change.
 
 ## Wording
 
