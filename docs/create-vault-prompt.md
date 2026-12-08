@@ -1,7 +1,7 @@
 ## Instructions for the agent
 
-Help the user create a blank private vault from the public repository
-https://github.com/nosoycesaros/tustaruma, then begin optional onboarding.
+Help the user create a blank private vault from a published vault ZIP or the
+public repository https://github.com/nosoycesaros/tustaruma, then begin optional onboarding.
 Follow the procedure below rather than asking the user to copy another prompt.
 Ask one focused question at a time and reuse information already supplied.
 
@@ -25,14 +25,66 @@ writes elsewhere. If the resolved location differs, explain it and obtain
 confirmation of the actual location before proceeding.
 
 Ask for approval to create the blank vault at the selected location, including
-copying hidden files and performing the three renames below, unless the user
+copying hidden files and, for source copying only, performing the three renames
+below, unless the user
 has already explicitly authorized that operation and destination. This approval
 does not authorize personalization writes.
 
 If the user already has a private vault, do not copy blank files over it.
 Offer to open that vault and resume its onboarding instead.
 
-### 2. Fetch, copy and verify
+### 2. Select a source and verify it before copying
+
+If the user explicitly requests a source revision, use the source-copy method
+below. Otherwise use a published vault release. Honor an explicitly requested
+release version; if it is unavailable or incomplete, explain and offer another
+version or source copying as a choice, never silently substitute.
+
+Otherwise enumerate the repository's published releases, including prereleases,
+using the Releases listing or API rather than the latest-release shortcut.
+Exclude drafts and unsupported versions. Supported versions are `v`-prefixed
+SemVer without build metadata; compare by SemVer precedence, including
+prerelease identifiers, and choose the highest. A stable version sorts above
+its own prereleases. Resolve the selection once and report it. If only betas
+exist, the highest supported beta is eligible. If none exist, offer source
+copying instead; do not pretend a release exists. A release represents its
+recorded source commit, not necessarily the current `main` branch.
+
+Locate the selected release's `tustaruma-<version>.zip` asset. Download it
+directly if your tools can transfer it into the workspace. If browser/network
+access and terminal/filesystem access are separate, offer its specific public
+versioned asset link and ask the user to download and attach that single ZIP.
+Do not assume browsing access means filesystem download works. Do not require
+an account, a companion manifest or checksum file, or software installation.
+
+#### Verify a vault ZIP
+
+Before extracting, inspect the ZIP's member names and types. Reject absolute
+paths, drive prefixes, backslashes, empty or dot/traversal components, duplicate
+members, symlinks, special entries and anything outside the single expected
+`tustaruma-<version>/` folder. Extract only after inspection, into a fresh
+isolated temporary location; do not execute archive content.
+
+Read that folder's `.tustaruma-release.json`. Require valid metadata identifying
+the expected version, repository and a full source commit, and a complete,
+unique, safe, sorted payload inventory with file lengths and SHA-256 digests.
+The manifest must not list itself. Compare every extracted regular payload file
+and its bytes, length and hash against the records; allow exactly the manifest
+as an extra file. Reject malformed or missing metadata, missing or extra files,
+corruption and inconsistencies before creating the destination. Report the
+selected version and recorded source commit. If an external `SHA256SUMS` is
+available it can additionally verify the whole ZIP, but its absence is not a
+failure. Internal consistency and an unauthenticated checksum do not establish
+publisher authenticity or independently prove the source commit.
+
+After verification and approval, recheck destination eligibility immediately
+before writing. Copy the named folder's **contents**, including hidden files
+and release metadata, directly into the destination, not the named folder
+itself. The instruction files already have their active names: do not rename
+them again. Compare the destination inventory and bytes against the verified
+folder and report the checks actually performed.
+
+#### Source-copy alternative
 
 Use available network and filesystem tools to fetch a complete snapshot of
 the public repository into a separate temporary source location. Use one
@@ -62,7 +114,7 @@ hidden files, all seven canonical skills, optional adapter source and `LICENSE`.
 Report the source commit, absolute destination and actual verification result.
 Do not claim verification if your tools cannot perform it.
 
-If copying or verification fails, stop before onboarding. Report the partial
+For either method, if copying or verification fails, stop before onboarding. Report the partial
 destination and what failed; do not overwrite or delete existing content or
 automatically retry into a now-nonempty destination.
 

@@ -1,14 +1,16 @@
 # Start here
 
-Tustaruma is a personal Markdown workspace under development toward `0.1.0-beta.1`, not a released beta. Start with one useful project or area; you do not need to fill every placeholder.
+Tustaruma is a personal Markdown workspace. Start with one useful project or area; you do not need to fill every placeholder. Check the project's Releases page for actual availability rather than assuming a particular version has been published.
 
 ## 1. Separate template and private vault
 
 If this is already a PRIVATE vault, skip to step 2. Otherwise, keep the trusted blank template as your source and choose a separate empty PRIVATE destination for your notes. Never personalize the public template or push your private vault to its public repository.
 
-Copy this blank vault directory's **contents** into the empty private destination using your file manager. Include hidden directories such as `.agents/` and `.obsidian/`, all seven canonical skills, optional adapter source, and `LICENSE`. In a source checkout, select the dedicated payload directory, not the repository root. Do not wrap the copied files in an extra payload folder.
+From a source checkout, copy this blank vault directory's **contents** into the empty private destination using your file manager. Include hidden directories such as `.agents/` and `.obsidian/`, all seven canonical skills, optional adapter source, and `LICENSE`. Select the dedicated payload directory, not the repository root. Do not wrap the copied files in an extra payload folder.
 
-Before opening the new private copy with an agent, rename these files **in the destination only**:
+Alternatively, if a versioned `tustaruma-<version>.zip` vault release is available, extract its single `tustaruma-<version>/` folder in an isolated location. This is different from GitHub's automatically generated repository source archives. Verify the internal `.tustaruma-release.json` inventory and hashes before copying its folder contents directly into the separate new or empty destination; the manifest is reserved release metadata, not personal memory. Its checks establish internal consistency, not publisher authentication. The release already has active instruction filenames; do not rename them again.
+
+For source copying, before opening the new private copy with an agent, rename these files **in the destination only**:
 
 | Blank source | Private-vault name |
 |---|---|
@@ -16,7 +18,7 @@ Before opening the new private copy with an agent, rename these files **in the d
 | `CLAUDE.md.template` | `CLAUDE.md` |
 | `workstations/communications/AGENTS.md.template` | `workstations/communications/AGENTS.md` |
 
-These are renames, not extra copies: the private vault has one maintained root `AGENTS.md`, with no separate defaults file. `CLAUDE.md` only points to it; the scoped communications file adds drafting rules. The `.template` suffix keeps vault instructions from being automatically loaded as contributor instructions in the public source. If a target name already exists, stop and compare rather than overwrite it. If using a blank copy whose instruction files have already been renamed, do not rename them again.
+These are renames, not extra copies: the private vault has one maintained root `AGENTS.md`, with no separate defaults file. `CLAUDE.md` only points to it; the scoped communications file adds drafting rules. The `.template` suffix keeps vault instructions from being automatically loaded as contributor instructions in the public source. Release packaging also performs the renames in isolated staging without changing source. If a target name already exists, stop and compare rather than overwrite it. If using a blank copy whose instruction files have already been renamed, do not rename them again.
 
 If you already have a separate private vault, skip blank-vault copying entirely. No runtime, dependencies, CLI, build step or initialization command is needed. Application settings and adapters are optional to use and are not installed or enabled by copying. Keep private backups and reconcile future changes manually; never copy blank defaults over personal content.
 

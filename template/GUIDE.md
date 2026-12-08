@@ -41,7 +41,7 @@ _setup/                    Optional adapter source and upkeep prompts
 
 ## Start small
 
-Use [START-HERE.md](START-HERE.md) to create a PRIVATE vault separate from the public template by copying this blank directory's contents into an empty folder, including hidden directories, all seven canonical skills, optional adapter source, and `LICENSE`. In a source checkout, copy only the dedicated payload directory's contents, not the repository root. Then rename `AGENTS.md.template` and `CLAUDE.md.template` to `AGENTS.md` and `CLAUDE.md`, including the scoped communications `AGENTS.md.template`, only in the destination. The layout above is the resulting private vault; the blank source uses non-active instruction filenames so agents do not load vault behavior during development. If this is already a private vault, skip blank-vault copying.
+Use [START-HERE.md](START-HERE.md) to create a PRIVATE vault separate from the public template. From source, copy the blank payload contents into an empty folder, including hidden files, skills, optional adapter source and `LICENSE`; then rename the three inactive instruction sources only in the destination. Alternatively, a published versioned vault ZIP has one named folder with active instruction names already materialized in isolated release staging. Verify it and copy its contents directly, not the wrapper, into an empty destination. Its `.tustaruma-release.json` is reserved release metadata, not personal content. GitHub's generated repository source archives are not vault ZIPs. If this is already a private vault, skip blank-vault copying.
 
 Setup and future updates are manual. No runtime, CLI or build step is required. Copied optional application settings and adapters are not automatically installed or enabled.
 
@@ -124,4 +124,4 @@ The public template contains placeholders and generic examples. The personalized
 
 Do not put credentials in the vault. Limit health, financial, relationship and third-party details to what is needed and explicitly approved. Optional professional content may have additional confidentiality obligations.
 
-This is a Markdown template under development, not a released beta. Ownership is a manual convention: preserve user-owned context/history, compare maintained procedures, and merge customized integration entries deliberately. Back up the private vault before updates; there is no automated enforcement or rollback. Licensed under MIT; see `LICENSE`.
+This is a Markdown template; check the project's Releases page for actual version availability. Ownership is a manual convention: preserve user-owned context/history, compare maintained procedures, and merge customized integration entries deliberately. Back up the private vault before updates; there is no automated enforcement or rollback. Licensed under MIT; see `LICENSE`.
