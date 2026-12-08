@@ -2,7 +2,7 @@
 
 A personal, agent-neutral second brain built from Markdown files: your life, career, learning and projects, with optional professional workflows.
 
-**Markdown template under development, not a released beta.** No executable tooling, automated checks, CLI or installers are included. Licensed under MIT; see [LICENSE](LICENSE).
+**Markdown personal-vault template.** Check the project's Releases page for actual release availability. No executable tooling, automated checks, CLI or installers are included in this vault. Licensed under MIT; see [LICENSE](LICENSE).
 
 Use a text editor, an optional Obsidian vault, or any agent that can read and write local files. No plugin, account, connector, scheduler or employer-specific service is required. An optional Claude adapter is included as source, not as the core workflow.
 
@@ -12,7 +12,7 @@ The downloaded template is public material. Your personalized vault is PRIVATE. 
 
 Start with [START-HERE.md](START-HERE.md). If this is already a private vault, continue with personalization there.
 
-Copy this blank vault directory's **contents**, including hidden directories such as `.agents/` and `.obsidian/`, into a separate empty private folder using your file manager. In a source checkout, select the dedicated payload directory, not the repository root. Do not wrap the copied files in an extra payload directory. Before opening the new copy with an agent, follow [START-HERE.md](START-HERE.md) to rename the root and scoped `AGENTS.md.template` files and root `CLAUDE.md.template` to their active names, in the destination only. If this is already your private vault, do not copy blank files over it.
+Copy this blank vault directory's **contents**, including hidden directories such as `.agents/` and `.obsidian/`, into a separate empty private folder using your file manager. In a source checkout, select the dedicated payload directory, not the repository root, and follow [START-HERE.md](START-HERE.md) to rename the instruction sources in the destination. A versioned vault ZIP, when available, has one named folder whose contents can be copied directly; its instructions are already active and its manifest is release metadata. Do not double-nest the folder or confuse the vault ZIP with a repository source archive. If this is already your private vault, do not copy blank files over it.
 
 The copy includes all seven canonical skills, maintained defaults, optional application settings, optional adapter source, and `LICENSE`. No runtime, dependencies, CLI or build step are needed. Application settings are optional to use; review them before enabling anything. Repository history and maintainer workflows are not part of this blank vault.
 

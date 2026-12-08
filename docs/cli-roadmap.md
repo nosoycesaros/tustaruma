@@ -2,6 +2,8 @@
 
 **Status: planned, not implemented or released.** This document defines the first CLI's scope for a later implementation change. There is no runnable creation command, installer, published package, or application build today. Use the manual setup in the [repository README](../README.md) and [vault setup guide](../template/START-HERE.md).
 
+Source copying and, when published, versioned vault ZIP extraction are separate manual creation methods. Maintainer packaging scripts and release automation are not a creation CLI, installer, updater or published CLI package. Vault ZIPs include reserved release metadata and already-active instructions; source files keep inactive names and are renamed only in private destinations or isolated release staging.
+
 ## Outcome and payload boundary
 
 The initial CLI will create a new blank private vault from a complete **bundled copy of the `template/` payload**. It will not scan the caller's working directory, copy the repository root, or use a personalized vault as release input.
@@ -43,6 +45,6 @@ Existing private-vault updates remain manual and require private backups and del
 
 ## Deferred implementation decisions
 
-A separate proposal will choose the language/runtime, command spelling, source-package layout, distribution channel, package format, and release process. It must also settle path/symlink safety, interrupted-copy recovery, and executable acceptance tests before implementation. This reorganization adds no CLI package scaffold, dependency manifest, installer, or archive build.
+A separate proposal will choose the CLI language/runtime, command spelling, source-package layout, distribution channel, package format, and release process. It must also settle path/symlink safety, interrupted-copy recovery, and executable acceptance tests before implementation. Maintainer packaging configuration does not constitute a CLI package or installer.
 
 That future change must verify complete payload parity under the documented instruction-filename mapping (including hidden files, all seven skills, adapters, and license), execution from an unrelated working directory without the source checkout, and unchanged sentinels in refused destinations. These are future acceptance criteria, not runtime test results for the current Markdown project.

@@ -1,6 +1,6 @@
 # Tustaruma vault instructions
 
-This is the canonical maintained vault instruction file, not a personal profile. It is stored as `AGENTS.md.template` in the blank source and renamed to root `AGENTS.md` only in a separate private copy; see `START-HERE.md`. All paths below are relative to that vault root.
+This is the canonical maintained vault instruction file, not a personal profile. It is stored as `AGENTS.md.template` in the blank source and renamed to root `AGENTS.md` in a separate private copy or isolated release staging; see `START-HERE.md`. All paths below are relative to that vault root.
 
 Keep personal rules in the user-owned `resources/personal-rules.md`, not here. Read those explicit preferences and local rules before applying the maintained rules. Task-specific owner instructions govern the authorized task; personal preferences can specialize workflows but neither they nor template rules grant extra permissions. Keep identity, knowledge and history in their user-owned files.
 

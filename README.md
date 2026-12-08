@@ -2,7 +2,7 @@
 
 A personal, agent-neutral second brain built from Markdown files: life, career, learning, and projects, with optional professional workflows.
 
-**Public development repository, not a private vault or a released beta.** The copyable blank vault lives in [`template/`](template/). There is no executable CLI, installer, updater, application build, or automated runtime test suite. Licensed under [MIT](LICENSE).
+**Public development repository, not a private vault.** The copyable blank vault lives in [`template/`](template/). Check Releases for actual availability. Maintainer packaging tests are not host/runtime tests; there is no creation CLI, installer, updater or application build. Licensed under [MIT](LICENSE).
 
 ## Create a private vault
 
@@ -34,6 +34,7 @@ Do not personalize the public template or copy blank files over an existing priv
 | [`.agents/skills/`](.agents/skills/) | Maintainer OpenSpec workflows, separate from the vault skill bundle |
 | [`openspec/`](openspec/) | Maintainer specifications and change artifacts |
 | [`docs/cli-roadmap.md`](docs/cli-roadmap.md) | Future creation-only CLI contract; no implementation |
+| [`docs/releasing.md`](docs/releasing.md) | Maintainer archive and release process |
 | [`LICENSE`](LICENSE) | Repository license; identical copy included in the payload |
 
 The vault layout, prompts, knowledge schema, and approval boundaries are documented in its own [README](template/README.md), [guide](template/GUIDE.md), and [schema](template/wiki/SCHEMA.md). Paths inside those files are vault-relative, not repository-relative.
@@ -44,7 +45,7 @@ Read [AGENTS.md](AGENTS.md) and the relevant OpenSpec change first. Keep templat
 
 ### Manual verification checklist
 
-There is no persistent automated payload/runtime test suite. For template changes:
+Maintainer packaging tests supplement, but do not replace, manual payload and host checks. For template changes:
 
 1. Compare the payload inventory and unchanged seed bytes against the pre-change inventory. Keep `.git/`, root maintainer `.agents/skills/`, `openspec/`, repository-only docs, and implementation tooling outside the payload. Only the seven personal-vault workflows belong in `template/.agents/skills/`.
 2. Confirm `.agents/skills/` in the payload contains `SKILL.md` for `tustaruma-draft-communication`, `tustaruma-meeting-notes-ingest`, `tustaruma-onboarding`, `tustaruma-scaffold`, `tustaruma-workspace`, `tustaruma-session-audit`, and `tustaruma-wiki-refresh`. Check matching directory/frontmatter names, their bundled rules/resources and each optional adapter's private-vault-relative delegation.
@@ -62,7 +63,7 @@ There is no persistent automated payload/runtime test suite. For template change
 
 7. When working on an OpenSpec change and the OpenSpec CLI is available, run `openspec validate <change-name> --strict` with the actual change name. Spec validation is not runtime or host-installation testing.
 
-Report actual checks and limitations. Do not claim a CLI invocation, automated suite, or client installation was tested when it was not.
+Run `bun test` and the local package checks in [docs/releasing.md](docs/releasing.md) where applicable. These check packaging behavior, not agent-host behavior or client installation. Report actual checks and limitations.
 
 ## Creation and updates
 

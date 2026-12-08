@@ -23,9 +23,9 @@ Follow the user's authorized scope. Do not send, publish, install, access accoun
 
 ## Verification
 
-Follow the manual verification checklist in root `README.md`: check payload inventory, all seven skills and adapter references, both instruction contexts, links, license equality, and an isolated copy including hidden files. Run `git diff --check`; for an OpenSpec change, run `openspec validate <change-name> --strict` when the CLI is available.
+Follow the manual verification checklist in root `README.md`: check payload inventory, all seven skills and adapter references, both instruction contexts, links, license equality, and an isolated copy including hidden files. Run the maintainer packaging tests and local package checks described in `docs/releasing.md` when relevant. Run `git diff --check`; for an OpenSpec change, run `openspec validate <change-name> --strict` when the CLI is available.
 
-Report the checks actually run and their limits. There is no application build or automated runtime test suite; do not invent commands or equate spec validation with payload/runtime testing.
+Report the checks actually run and their limits. Packaging tests are not host/runtime tests; there is no application build. Do not invent commands or equate spec validation with payload/runtime testing.
 
 ## Current status
 
