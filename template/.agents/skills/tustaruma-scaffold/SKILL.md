@@ -9,12 +9,29 @@ Read `AGENTS.md` and `wiki/SCHEMA.md`. Confirm a PRIVATE target vault. Use suppl
 
 ## New project
 
+Before proposing a project or area page, prepare its **Sources of truth** line. Cite only the artifacts the owner names; do not add folders, siblings or exclusions. For missing sources, use *TBC* and ask. Keep supporting evidence separate.
+
 1. Propose `wiki/projects/<name>.md` from its template: summary, current state with attributed source and verification date only when actually verified, next actions, blockers, relevant people if any, decisions and sources. Attribute owner-reported context; label unverified external state explicitly. Set status only when established by a stated source, otherwise omit it and note status unknown. Omit an unestablished `as_of`; never inherit status or verification dates from a template or an access check. Remove irrelevant template sections in the proposal.
 2. Offer a project `MEMORY.md` only when a separate working history is useful, including solo learning or experimentation. Link it from the wiki page once it exists.
 3. Offer project `AGENTS.md` only for specific behavioral rules not already defined at root. Keep changing facts in the wiki.
 4. Supporting artifacts go into the nearest `resources/` folder. External systems are optional references, not required scaffolding.
 5. Propose index entry, relevant existing-page links, optional workstation active-project reference and a wiki log entry together with the main files.
 6. Apply only the approved scope and report actual paths changed. Do not invent contacts or create empty supporting pages to fill a checklist.
+
+## New area or influence page
+
+Propose an `areas/` page only for confirmed accountability. If the vault owner contributes to something owned by others, propose a page in the fitting existing section (for example `tech/` or `orgs/`) with a Part | Owner | My role table. Use directs, consults or informed when confirmed, otherwise leave the role unknown. Confirm the wording before proposing an influence link in `wiki/role/responsibilities.md`. Do not infer decision rights or accountabilities. Include navigation and log updates in the proposed scope.
+
+## Rename or replace a wiki section
+
+List these changes in the proposal; apply only the approved scope. Stop on path collisions.
+
+1. Update the section row in `wiki/SCHEMA.md`.
+2. Update the affected templates and pages' frontmatter `type` and type tag, and their definitions in the schema.
+3. Update affected routing tables and route references, including relevant rules and skills.
+4. Update the section heading and entries in `wiki/index.md`.
+5. Update links to the old path throughout the vault except historical log entries. Preserve those entries and append the approved batch to `wiki/log.md`.
+6. Check that every changed link resolves. Report the result and list any unresolved targets; do not call the rename verified while any remain.
 
 ## New workstation
 

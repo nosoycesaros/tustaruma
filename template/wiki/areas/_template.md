@@ -10,7 +10,9 @@ sources: []
 
 # {{Area name}}
 
-{{An ongoing interest, commitment or responsibility without a fixed end date.}}
+**Sources of truth:** *TBC* (list only the sources the owner names; ask about any missing source).
+
+{{An ongoing commitment or responsibility the owner is accountable for.}}
 
 ## Current state
 
