@@ -25,3 +25,17 @@
 - Publication decisions were tested with mocks and workflow guards inspected
   locally. No GitHub Actions run, remote release, public download, agent-host
   installation, or host compatibility test was performed.
+
+## Archive re-verification
+
+- The publication test now stores the earlier tag, published release and both
+  assets in the same version-aware mock used for the new release. It checks
+  their state and the mutation log after a partial upload failure, a successful
+  retry and a no-op retry of the published release.
+- Two disposable mutations failed the targeted test: looking up `v0.0.9`
+  instead of the requested version triggered a release identity conflict;
+  publishing the earlier release made the mutation log assertion fail. The
+  original implementation passed without production changes.
+- Bun 1.4.5: `bun test` passed 9 tests and 224 assertions. Strict validation
+  passed for the change and all six canonical specs after sync. Publication
+  behavior was tested with a mock, not with GitHub writes.
