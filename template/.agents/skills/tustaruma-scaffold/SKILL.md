@@ -24,6 +24,8 @@ Confirm that focused routing is useful and that an existing workstation cannot c
 
 Propose the project status and a dated outcome/lesson; update its index placement and relevant active-project references after approval. Keep the wiki page. Archiving a working folder is optional and requires explicit approval for the move and destination. If authorized, check collisions, update links and the archive catalog, and preserve contents. Never delete or overwrite a folder as part of lifecycle cleanup. A request to pause does not itself authorize a move.
 
+If the owner confirms a related draft has landed, follow `drafts/README.md` if present: propose the target and comparison with any published version, the changes for each `lands_in` page, and the archive move as separate numbered items. Landing or closing never authorizes publication or sending. Propose a pointer instead of keeping a live local copy only if publication occurred and the owner confirms the external source is canonical; otherwise retain the approved local canonical content. After separate approval of the move and destination, archive the landed or dropped working draft under `workstations/_archive/drafts/`, preserving contents and repairing register and catalog links. Record a one-line reason for a drop.
+
 ## Conventions
 
 Use path-qualified links to actual pages. Distinguish rules, current facts and event history. Local task lists may be canonical; do not mirror external task statuses into MEMORY. Include source metadata only when a real relationship with that source exists. Log each approved wiki maintenance batch.

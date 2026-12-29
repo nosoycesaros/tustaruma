@@ -24,6 +24,7 @@ The copy includes all seven canonical skills, maintained defaults, optional appl
 | Personal rules | `resources/personal-rules.md` | Owner-specific preferences, seeded once and never replaced by upgrades |
 | Personal context | `resources/` | Identity, voice and working preferences |
 | Knowledge | `wiki/` | Dated facts, goals, relationships and project summaries |
+| Drafts (optional) | [`drafts/README.md`](drafts/README.md) | Work in review, not evidence of current facts |
 | Working history | `MEMORY.md` files | Decisions, notes and actions |
 | Focused workflows | `workstations/` | Task-specific rules and references |
 | Portable skills | `.agents/skills/` | Canonical procedures readable by any file-capable agent |

@@ -9,6 +9,7 @@ Tustaruma is a personal Markdown knowledge workspace. It can hold a learning pla
 | Rules | Root/scoped `AGENTS.md` | Canonical maintained rules, context routing and scoped additions |
 | Personal context | `resources/` | Identity, voice, preferences |
 | Wiki | `wiki/` | Dated summaries, current facts, relationships |
+| Drafts (optional) | [`drafts/README.md`](drafts/README.md) | Unsettled documents and their intended destinations |
 | Working history | `MEMORY.md` files | Events, actions, decisions with context |
 | Workstations | `workstations/` | Focused workflows and supporting resources |
 | Portable skills | `.agents/skills/` | Canonical repeatable procedures |
@@ -32,6 +33,7 @@ wiki/
   partners/ boards/ orgs/ tech/  Optional specialist sections
   1on1s/                   Optional conversations and agreed follow-ups
   _review/                 Unresolved questions
+drafts/                    Optional work in progress and register
 workstations/
   communications/          Drafting resources
   _archive/                Archived project folders, if explicitly moved
@@ -60,9 +62,13 @@ A project needs `wiki/projects/<name>.md`. It does not automatically need a fold
 - A project `AGENTS.md` exists only for real project-specific rules.
 - Supporting artifacts belong in the nearest `resources/` folder.
 
+Keep one version of each vault rule, including owner-specific rules in `resources/personal-rules.md`. When a host config or prompt points to the vault rather than copying the rule, an owner edit carries across hosts without parallel wording drifting. If a copy is unavoidable, compare it with the vault before relying on it and propose reconciling differences rather than patching each copy separately.
+
 A workstation groups repeated work such as writing or study. If one is useful, give it scoped rules and a working log, add its root routing row, and link its projects. Avoid duplicating facts across layers.
 
 For paused or completed projects, first propose the lifecycle change. Update the wiki and index after approval. Keep the wiki page as history. Moving a project folder into `_archive/` needs separate explicit approval and link repair; pausing does not require moving or deleting files.
+
+Unsettled documents go in the optional drafts layer rather than the wiki. A draft stays `in-review` until the owner confirms it has `landed` or is `dropped`. A landing is not permission to publish, update the wiki or move files. Follow [the register and lifecycle](drafts/README.md) for separate approvals and archival; if the folder is missing, leave it absent unless requested.
 
 ## Navigation and links
 
