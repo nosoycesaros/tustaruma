@@ -26,7 +26,7 @@ wiki/
   index.md                 Navigation
   log.md                   Approved change history
   role/                    Goals and responsibilities (personal or professional)
-  areas/                   Ongoing commitments and interests
+  areas/                   Ongoing commitments the owner is accountable for
   projects/                Work with an outcome
   people/                  Relevant relationships, minimally recorded
   systems/                 Local and optional external sources of truth
@@ -107,6 +107,14 @@ The owner controls writes. An agent proposes file, section, exact text and sourc
 All live in `.agents/skills/<name>/SKILL.md`. Plugin files are thin optional adapters, not duplicate sources of truth. A host must be able to read the private vault to use them. No packaged ZIP is supplied, and actual host installation is untested.
 
 Nothing runs automatically. Ask for reviews when needed; scheduling is a separate host-specific choice requiring explicit authorization. Missing integrations do not block local workflows.
+
+### Optional example: scheduled refresh contract
+
+The default is **no scheduling**. If the owner asks for a scheduled refresh, offer the following example for them to adapt and adopt in `resources/personal-rules.md`. The contract does not create a schedule, grant source access or authorize a job. Scheduling and any external access require separate explicit authorization.
+
+- **Write scope:** name the pages and sections the job may rewrite (for example, Current state and Open work on selected project pages), and the authorized sources it may use for each. Rewrite only those sections when supported by those sources.
+- **Verification:** record the date actually checked for each updated claim in its allowed section or the report. If the source is missing, unavailable or conflicting, flag it; do not guess or advance verification dates.
+- **Report only:** flag stale claims, broken links, off-taxonomy tags, duplicated statuses and all other findings outside the write scope. Do not change frontmatter, index, history, rules or other sections unless explicitly included in the applicable authorization and contract.
 
 ## Manually adopt renamed skills
 

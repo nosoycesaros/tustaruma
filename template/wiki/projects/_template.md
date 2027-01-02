@@ -10,6 +10,8 @@ sources: []
 
 # {{Project name}}
 
+**Sources of truth:** *TBC* (list only the sources the owner names; ask about any missing source).
+
 ## Summary
 
 {{What you want to achieve and why. Solo projects are welcome.}}

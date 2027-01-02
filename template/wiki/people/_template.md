@@ -8,6 +8,10 @@ sources: []
 
 # {{Preferred name}}
 
+**Also known as (optional):** {{confirmed name variants only}}
+
+**Status (optional):** {{left the relevant context; include that context and date if known. Keep this page so its links still resolve.}}
+
 ## Relationship and context
 
 {{Why this person is relevant. Minimize personal and third-party details; record only approved context.}}

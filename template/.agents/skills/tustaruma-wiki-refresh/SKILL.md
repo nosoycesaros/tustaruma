@@ -21,8 +21,14 @@ Report wiki pages in scope that cite drafts as evidence, not links labeled as pe
 
 For each proposed correction show file, section, exact text, evidence/date and uncertainty. Propose changes to Current state or Open work only when supported; do not rewrite goals, relationships or decisions based on a task tracker alone.
 
+Flag departed people still referenced in open actions and, if the vault uses drafts, in relevant drafts. If they are named as owners or assignees, propose owner unknown or ask for the successor; retain their person pages and historical attributions.
+
+Report loose, duplicated or misplaced files as a table: File | Classification | Evidence/differences | Proposal. Classify each row as a copy of canonical material, open topic, scratch artifact or other. Compare copies against the authorized canonical source and report differences before proposing removal or replacement with a link. If comparison is unavailable, report the limitation and leave removal unproposed. Act only on individually approved rows.
+
 ## 3. Apply only approved proposals
 
 Wait for explicit approval. Write only the approved scope, update edit dates and only genuinely verified state dates, maintain index entries and append a `refresh` entry naming changed pages in `wiki/log.md`. No log write is needed for a read-only review unless separately approved. Report actual writes, skipped sources, remaining risks and unresolved conflicts. Never push to external systems or create scheduled activity.
+
+For a separately authorized scheduled refresh, use only the owner-adopted contract in `resources/personal-rules.md` (see `GUIDE.md` for an optional example). Within that job, rewrite only the named sections from named sources; report all other findings without writing them. Without a contract and explicit authorization, nothing runs automatically.
 
 Never store credentials, passwords, access tokens or recovery codes in the vault, even if supplied in source material. Redact secrets and minimize sensitive personal or third-party details.
