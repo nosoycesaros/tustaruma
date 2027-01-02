@@ -20,7 +20,7 @@ See `proposal.md` for motivation. The payload is Markdown instructions; behavior
 
 ### 1. `drafts/` at the vault root, outside `wiki/`
 
-Drafts are not entities and must not be cataloged as facts, so they sit beside `wiki/` rather than inside it. `drafts/README.md` is both the convention and the register, like `workstations/_archive/README.md`. Alternative: a `status: draft` frontmatter field on wiki pages. Rejected because agents already read the wiki as evidence; a field is easy to miss, a folder boundary is not.
+Drafts are a standard layer for iterating on unsettled documents. The complete blank payload always includes `drafts/README.md` with an empty register. Drafts are not entities and must not be cataloged as facts, so they sit beside `wiki/` rather than inside it. `drafts/README.md` is both the convention and the register, like `workstations/_archive/README.md`. Alternative: a `status: draft` frontmatter field on wiki pages. Rejected because agents already read the wiki as evidence; a field is easy to miss, a folder boundary is not.
 
 ### 2. Archive location reuses `workstations/_archive/`
 
@@ -56,4 +56,4 @@ The template does not ship or require git. Rules are phrased "when the vault use
 
 ## Migration Plan
 
-Manual, like other template changes: owners compare the incoming `AGENTS.md.template`, `SCHEMA.md` and skills with their files, copy `drafts/README.md` only if they want the layer, and merge rules deliberately. Rollback is not copying the change.
+Existing vaults update manually: owners compare the incoming `AGENTS.md.template`, `SCHEMA.md` and skills with their files, add the seed register if missing and approved, and merge rules deliberately. Never overwrite an existing register or recreate a missing one without approval. Ordinary work in an older or customized vault can continue without it. Rollback is not copying the change.

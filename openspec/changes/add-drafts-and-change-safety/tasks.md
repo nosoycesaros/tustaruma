@@ -3,10 +3,10 @@
 ## 1. Drafts layer
 
 - [x] 1.1 Capture the pre-edit payload inventory, then add a blank `template/drafts/README.md` with purpose, lifecycle (`in-review`, `landed`, `dropped`), landing and dropping steps, the pointer handover, and an empty register table (Draft, Status, Target, Lands in); verify it contains no personal or example content and that the inventory differs only by this file.
-- [x] 1.2 Add the drafts layer to `AGENTS.md.template` (files table row, drafts-are-not-facts paragraph, routing row), `README.md` (layer table), `GUIDE.md` (layout and lifecycle) and `wiki/SCHEMA.md` (layers table); verify every reference resolves to `drafts/README.md` from the vault root.
+- [x] 1.2 Document drafts as a standard layer in `AGENTS.md.template` (files table row, drafts-are-not-facts paragraph, routing row), `README.md` (layer table), `GUIDE.md` (layout and lifecycle) and `wiki/SCHEMA.md` (layers table). Verify those entry points link to the shipped register without treating it as optional.
 - [x] 1.3 Add the pointer handover rule to `wiki/SCHEMA.md` and the landing and archive step to `tustaruma-scaffold`; verify the wording requires owner confirmation that the external system is canonical and never authorizes publication by itself.
 - [x] 1.4 Update `tustaruma-workspace` (answer status from wiki, not drafts) and `tustaruma-wiki-refresh` (report wiki pages citing drafts as evidence and in-review drafts with missing `lands_in` pages); verify both stay read-only by default.
-- [x] 1.5 Walk through synthetic cases: start a draft, status question with a draft present, mid-review confirmed fact, land with publication, land without a canonical external system, drop, vault with no `drafts/`. Record pass or fail per case in `verification.md`.
+- [x] 1.5 Walk through synthetic cases: start a draft, status question with a draft present, mid-review confirmed fact, land with publication, land without a canonical external system, drop, existing vault with no drafts register. Record results in `verification.md`.
 
 ## 2. Change safety
 

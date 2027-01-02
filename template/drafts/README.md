@@ -1,6 +1,6 @@
 # Drafts
 
-This optional layer holds plans, proposals and other documents the owner is still shaping. Drafts are not current facts or evidence for the wiki, MEMORY or profile resources. If `drafts/` is absent, do not recreate it unprompted; the rest of the vault works without it.
+This is the vault's standard home for iterating on plans, proposals and other unsettled documents. Every new vault starts with this register and no draft entries. Drafts are not current facts or evidence for the wiki, MEMORY or profile resources.
 
 ## Lifecycle
 

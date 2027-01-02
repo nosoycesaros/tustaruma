@@ -16,7 +16,7 @@ The wiki is the dated, compiled view of the owner's life, career, learning and p
 |---|---|---|
 | Sources and history | Relevant MEMORY logs, resources and supplied notes; optional authorized external sources | Evidence and detailed events |
 | Wiki | `wiki/` | Current summaries, goals, relationships and provenance |
-| Drafts (optional) | `drafts/README.md` ([register](../drafts/README.md)) | Unsettled documents, never current-state evidence |
+| Drafts | `drafts/README.md` ([register](../drafts/README.md)) | Unsettled documents, never current-state evidence |
 | Rules and procedures | Root/scoped AGENTS and `.agents/skills/` | How agents work; not an entity database |
 
 ## Project files

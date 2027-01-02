@@ -12,7 +12,7 @@ Manually traced the synthetic inputs below through the shipped Markdown procedur
 | Owner says a revision is final and wants it published | Pass | Drafts procedure and scaffold propose the target/diff against the previous publication, individual wiki updates and the archive as numbered steps. Publication needs separate explicit authorization. Once published and owner-confirmed canonical, the schema routes future reads/edits to the authorized external source via the metadata-and-summary pointer. Archive requires approval of the move and destination. |
 | A shared copy does not become canonical | Pass | No pointer; establish or retain the approved local final content as `local-canonical` before archiving the working draft. The local authority is not lost by sharing. |
 | Owner abandons the study plan | Pass | Propose `dropped`, the one-line reason and a move to the existing archive convention. Keep bytes and links, and don't move until authorized. |
-| Vault has no `drafts/` | Pass | Ordinary status and refresh still proceed from wiki evidence. A missing register is skipped, not recreated. |
+| Existing vault has no drafts register | Pass | Ordinary status and refresh still proceed from wiki evidence. For requested draft work that needs the register, root instructions say to flag its absence and propose restoring it without writing before approval. |
 | Owner changes an introduction between turns | Pass | Re-read immediately before editing; keep the owner's revised introduction and apply only the approved edit. If the approval no longer fits, propose a revision instead of overwriting. |
 | Unrelated unstaged and pre-staged work exists | Pass | Inspect staged and unstaged changes; record only the batch's own edits once, without touching unrelated work. If the batch cannot be isolated, stop before recording. |
 | Plain-folder vault | Pass | The re-read and approval rules still apply. No Git initialization, staging or commit is required. |
@@ -33,3 +33,9 @@ Manually traced the synthetic inputs below through the shipped Markdown procedur
 - `bun install --frozen-lockfile` installed the locked dependency. Baseline `bun test`: 9 passed. The two new drafts checks failed before implementation for the missing seed and routes; full suite after implementation: 11 passed, 0 failed across 7 files.
 - `git diff --check`: passed. `openspec validate add-drafts-and-change-safety --strict`: change valid.
 - No separate lint, type-check or application build scripts are defined. Tests and payload checks do not validate host discovery, compliance, plugin installation or external access.
+
+## PR review follow-up
+
+- The updated routing test failed on the original optional label and passed after the template update. Both drafts tests passed with Bun 1.4.5. Strict validation passed for the change and all seven OpenSpec items.
+- A fresh isolated copy contained the empty register without an opt-in. Verified all 60 file bytes and 40 directory paths before the three destination-only renames and again against the renamed inventory. Seven skills, seven skill adapters, six command adapters, the license and 12 local links from the four changed entry points checked out.
+- A fresh local `bun test` run passed 9 tests; the two archive suites could not load without `fflate`, as at the follow-up baseline. The local ZIP command could not load the same dependency. The earlier full-suite and packaging results are historical, not checks of this revision.

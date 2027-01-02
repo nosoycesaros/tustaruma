@@ -6,18 +6,23 @@ Give the owner a place to iterate on documents that are not yet facts, and defin
 
 ## ADDED Requirements
 
-### Requirement: Optional drafts layer
+### Requirement: Standard drafts layer
 
-The payload SHALL include `drafts/README.md` describing an optional work-in-progress layer at the vault root, a lifecycle with the states `in-review`, `landed` and `dropped`, and a register table with at least Draft, Status, Target and Lands in columns. The seed MUST be blank: no example drafts, personal topics or real targets.
+The complete blank payload SHALL include `drafts/README.md` as the standard work-in-progress layer at the vault root. The register SHALL describe a lifecycle with the states `in-review`, `landed` and `dropped` and contain a table with at least Draft, Status, Target and Lands in columns. The seed MUST be blank: no example drafts, personal topics or real targets.
+
+#### Scenario: New vault starts from the complete template
+- **WHEN** a new vault is created by copying the full template or using its release archive
+- **THEN** it includes `drafts/README.md` with an empty register without requiring an opt-in
 
 #### Scenario: Owner starts a document they are still shaping
 - **WHEN** the owner asks an agent to work on a plan, proposal or other document that is not settled
 - **THEN** the agent proposes a `drafts/<name>.md` (or `drafts/<name>/` folder for multi-file work) and a register row naming its intended target and the wiki pages it will land in
 - **AND** writes them only after approval
 
-#### Scenario: Vault has no drafts folder
-- **WHEN** an owner has deleted or never used `drafts/`
-- **THEN** agents do not recreate it unprompted and other workflows continue to work without it
+#### Scenario: Existing vault has no drafts register
+- **WHEN** an older or customized vault has no `drafts/README.md`
+- **THEN** other workflows continue to work and agents do not recreate it without approval
+- **AND** if requested draft work needs the register, the agent flags its absence and proposes restoring it
 
 ### Requirement: Drafts are proposals, not facts
 
