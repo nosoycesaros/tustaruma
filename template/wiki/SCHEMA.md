@@ -16,6 +16,7 @@ The wiki is the dated, compiled view of the owner's life, career, learning and p
 |---|---|---|
 | Sources and history | Relevant MEMORY logs, resources and supplied notes; optional authorized external sources | Evidence and detailed events |
 | Wiki | `wiki/` | Current summaries, goals, relationships and provenance |
+| Drafts | `drafts/README.md` ([register](../drafts/README.md)) | Unsettled documents, never current-state evidence |
 | Rules and procedures | Root/scoped AGENTS and `.agents/skills/` | How agents work; not an entity database |
 
 ## Project files
@@ -76,6 +77,8 @@ sor_last_synced: "YYYY-MM-DD"
 ```
 
 Only record a sync date when source comparison/import actually happened. Pointer means link/summary; mirror means copied content; derived means synthesis. No type authorizes external access, sync or publication. AGENTS/MEMORY are local-canonical and need no source frontmatter.
+
+After separately authorized publication of landed content, hand authority over only if the owner confirms the external system is canonical. Propose a wiki `content_type: pointer` with the applicable `sor_*` fields and a short summary, and propose retiring the draft under the register's archive procedure instead of keeping a parallel live copy. Future questions and edits go to the canonical source, within authorized access; the pointer is navigation. Sharing a noncanonical copy leaves the final vault content `local-canonical` and does not trigger a handover.
 
 ## Tags
 
