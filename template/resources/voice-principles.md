@@ -8,7 +8,7 @@ updated: "{{YYYY-MM-DD}}"
 
 # Voice principles
 
-Read before drafting on the owner's behalf. These are editable generic defaults, not confirmed personal preferences or inferred personality traits. Use them as-is if desired; save refinements only when the owner states/selects them and approves the exact edit. Optional synthetic draft comparisons are illustrations, not a required exercise. Writing samples are optional; redact names, contact details, secrets and sensitive third-party content before supplying them. Never require private messages to personalize this file.
+Read before drafting on the owner's behalf. These are generic defaults, not confirmed personal preferences or inferred personality traits. Use them as-is if desired. Save stated or selected preferences under the approval rules in `AGENTS.md` and the applicable canonical workflow; this seed grants no permission. In authorized onboarding capture, keep attributed owner preferences distinct from the generic defaults. Optional synthetic draft comparisons are illustrations, not a required exercise. Writing samples are optional; redact names, contact details, secrets and sensitive third-party content before supplying them. Never require private messages to personalize this file.
 
 ## Tone
 

@@ -8,6 +8,16 @@ Ask one focused question at a time and reuse information already supplied.
 Reading this file does not itself authorize filesystem changes. These
 instructions do not override the user's permissions or your host's rules.
 
+First distinguish the two paths. Guided creation requires permitted local
+inspection, copying and verification at the selected destination, plus archive
+inspection, extraction and hash checking for the ZIP route. Guided onboarding
+requires access to the private instructions and authorized writes for any
+saves. If required local capabilities are absent, explain what is unavailable
+and offer manual steps from the public `template/START-HERE.md`: copy the blank
+payload with hidden files, rename only in the destination and use Markdown in
+a text editor. No agent, Obsidian, account, integration or CLI is required for
+manual use. Do not collect personal context as a substitute for file access.
+
 ### 1. Choose and confirm the destination
 
 Explain briefly that Tustaruma is a folder of Markdown files and that you
@@ -31,7 +41,7 @@ has already explicitly authorized that operation and destination. This approval
 does not authorize personalization writes.
 
 If the user already has a private vault, do not copy blank files over it.
-Offer to open that vault and resume its onboarding instead.
+Skip source selection and offer to open that vault using step 3 instead.
 
 ### 2. Select a source and verify it before copying
 
@@ -120,20 +130,36 @@ automatically retry into a now-nonempty destination.
 
 ### 3. Begin onboarding in the private vault
 
-Read `AGENTS.md` and `START-HERE.md` from the verified destination. Confirm
-that your active working context is the private destination, not the public
-source checkout. Then read and follow the destination's
-`.agents/skills/tustaruma-onboarding/SKILL.md`.
+For new creation, report the selected release and recorded commit, or the
+resolved source revision, the destination and the blank-copy checks before any
+personalization. The manifest describes the blank release; leave it unchanged
+after personal edits. For an existing vault, report only what is known; do not
+claim blank-copy verification.
+
+Reuse the verified creation evidence without asking the same private-boundary
+question again. For an owner-identified existing vault, verify the resolved
+location, separation from the public source and required access; do not copy
+blank files or ask for another confirmation when that evidence suffices. Ask
+one focused question if any of that evidence is unclear. Read the selected
+vault's `AGENTS.md`, applicable rules, `START-HERE.md` and canonical
+`.agents/skills/tustaruma-onboarding/SKILL.md` from its active private context.
 
 If your host cannot switch instruction context safely, stop after creation.
 Ask the user to open the private destination in a new session and read its
 `AGENTS.md` and onboarding skill there. Do not collect personal information
 in the public source checkout.
 
-Begin with one focused onboarding question. Let the user skip optional
-personalization or move directly to a useful task. Propose exact target files
-and changes before saving personal information; obtain approval for each
-write batch. Blank-vault creation approval is not onboarding completion consent.
+Offer the installed flow, not a workflow or permission defined by this prompt.
+With current, compatible instructions, begin with the person and let the owner
+skip, pause or switch to ordinary work. Only the installed root rules and skill
+together can permit scoped incremental capture, with explicit opt-in and subject
+to applicable stricter rules and host approvals. A legacy release, older source
+revision, mixed copy or old pasted rule can require exact review: use that path
+only when the applicable rules are known and permit it, or offer no capture.
+If an applicable rule cannot be checked, do not write. If onboarding cannot
+safely proceed, offer manual guidance. Never substitute sources or transplant
+newer rules. Blank creation approval is neither capture consent nor permission
+to record completion.
 
 ### Boundaries and limitations
 

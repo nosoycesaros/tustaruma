@@ -4,7 +4,7 @@ A personal, agent-neutral second brain built from Markdown files: your life, car
 
 **Markdown personal-vault template.** Check the project's Releases page for actual release availability. No executable tooling, automated checks, CLI or installers are included in this vault. Licensed under MIT; see [LICENSE](LICENSE).
 
-Use a text editor, an optional Obsidian vault, or any agent that can read and write local files. No plugin, account, connector, scheduler or employer-specific service is required. An optional Claude adapter is included as source, not as the core workflow.
+Use a text editor without an agent or account; Obsidian is optional. For guided help, use a host with access to the selected private files and their active instructions, plus permission for any writes. No plugin, connector, scheduler or employer-specific service is required. An optional Claude adapter is included as source, not as the core workflow.
 
 ## Start with a private vault
 
@@ -32,14 +32,14 @@ See [GUIDE.md](GUIDE.md) for architecture and [wiki/SCHEMA.md](wiki/SCHEMA.md) f
 
 ## Everyday prompts
 
-- “Help me set up this private vault using the onboarding skill.”
+- “Use the onboarding skill in this verified private vault. Start with what would be useful to know about me and explain my options before saving.”
 - “What is my next step on the home project? Show the source and its date.”
 - “Capture these notes; propose the files and exact text before writing.”
 - “Draft a message to a friend using my voice. Do not send it.”
 - “Audit this session for anything worth keeping.”
 - “Review stale project pages. Report first; do not change files.”
 
-Agents propose changes for approval. They do not monitor accounts, refresh pages or run on a schedule by default. Local notes and pasted material are sufficient; external access is opt-in and limited to the requested task.
+Agents normally propose exact changes for approval. In active onboarding, the installed root rules and skill may also allow explicit incremental capture in named existing resources, subject to owner and host rules; you can choose review-first or no capture. No profile, project or completion flag is needed for ordinary work. Agents do not monitor accounts, refresh pages or run on a schedule by default. External access is separately opt-in and limited to the requested task.
 
 ## Updates
 
