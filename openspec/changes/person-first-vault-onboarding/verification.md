@@ -1,0 +1,25 @@
+# Verification
+
+The planning artifacts were copied into the dedicated task worktree without moving or modifying the originals. The initial walkthrough below used base `4f38002`; the task branch was subsequently brought up to date with the drafts and change-safety changes on `main`. The combined root rules retain stricter applicable owner and host limits, including pasted exact-review instructions.
+
+Compared the 59 payload files and 39 directories (including hidden entries) with a fresh copy outside the checkout, then verified identical bytes and the three documented destination-only renames. The eight changed payload files matched the intended scope against `4f38002`. Checked root contributor context, the thin Claude pointer, seven canonical skills, adapters, commands and license equality. Checked 25 Markdown/wiki link candidates: four unmatched targets are unchanged examples (the guide's language-study example, two ellipses in the tech seed and a commented person placeholder). The wiki schema and workspace, scaffold and audit procedures were unchanged.
+
+## Scripted instruction walkthrough
+
+Fifty turns were traced against the copied text using synthetic input. Decisions and dialogue/outcomes were scripted, not produced by a deployed agent; permitted fixture writes were applied and read back and no-write cases compared snapshots. Host approval and unavailable read-back were simulated. Only the reported fixture paths changed; protected and alternate-vault targets and the source payload were unchanged.
+
+| Scenario | Scripted response, operations and resulting paths |
+|---|---|
+| Browser only, ambiguous or public location, blocked switch | Offer manual setup, ask one focused question for ambiguity, or open a new private session. No personal solicitation or writes. |
+| Verified source, verified ZIP, existing vault | Use the resolved provenance and private-context evidence without asking again; no onboarding writes on entry. Existing vault is not recopied. |
+| Legacy ZIP, selected older source revision, both mixed root/skill directions, old pasted rule and customized voice exact-review rule | Follow the selected instructions and known stricter limits; exact review where allowed, no incremental offer, source substitution or instruction transplant. No writes. Synthetic ZIPs used inspected inventories and hash checks; current ZIP manifest bytes were unchanged after edits. |
+| Publisher mentions a project, skips profile, uses generic defaults, switches to a local draft and resumes | Acknowledge the mention without planning, scaffolding or opening source discovery. Draft without a save; reuse known answers, not consent. No writes. |
+| Configuration question, no write capability, unrequested source URL | Distinguish saved profile, discussed preference and unverified state. Offer no-write/manual use if writes unavailable. No URL access, install, setup or save. |
+| Silence, pending exact review, no capture, pre-opt-in facts, narrowing, revocation, pause, vault/session change, consent evidence lost, duplicate fact | No attempted writes or catch-up; exact review remains pending; no claim of a new save. |
+| Explicit scoped opt-in; profile and attributed voice preference | Applied and verified separate edits to `resources/me.md` and `resources/voice-principles.md` with actual edit dates. Unrelated bytes, generic guidance, wiki, setup state and manifest preserved. |
+| Sensitive/third-party details, synthetic credential marker, conflict, correction or removal, and unrelated writes/actions | No attempted write, secret retention or echo. Separate minimum/exact approval is needed where applicable; generic voice guidance did not block adding an attributed owner preference, but an existing owner preference was not replaced. No source map, rule, project, log, audit or external action. |
+| Host denial, independent successful write, second operation without verification | Denied habit edit made no changes; approved independent change to `resources/ways-of-working.md` was dated and verified. Separate simulated attempt at `resources/me.md` could not be verified and did not add a claimed save or retry. |
+| Read-only vault, missing/redirected resource, unreadable rule, changed resource | Skipped before write. Checked protected target bytes and preserved the simulated concurrent owner edit. |
+| Continue, finish without any profile or project, approve or decline recording, host denial, already true, missing/duplicate/malformed marker and revisit | Only explicit authorized recording changed `resources/setup-state.md` (the single false body marker and `updated`). Other cases made no edits or, for simulated host denial, no applied edit. Flag did not gate ordinary work; audit was mentioned without invocation. |
+
+The isolated pinned Bun suite passed (9 tests, 224 assertions); strict OpenSpec validation passed. No application build or separate lint/typecheck is configured. No real host behavior, approval UI or skill discovery was tested, no adapter was installed or activated, and no private vault was used.

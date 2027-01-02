@@ -8,6 +8,6 @@ tags: []
 
 onboarding_confirmed: false
 
-This explicit flag records whether the owner confirmed the minimal PRIVATE vault setup. Do not infer completion from placeholder presence or absence. Set `onboarding_confirmed: true` only after the owner confirms the minimal profile, boundaries and first useful goal/project; propose the edit and record an actual edit date then. Optional fields may stay blank indefinitely.
+This standalone Markdown body marker records completion only if the owner chooses to record it. Finishing the conversation requires no profile, project or saved notes. With specific approval and permitted access, change a single valid false marker to `onboarding_confirmed: true`, set `updated` in frontmatter to the actual edit date and verify the result. Keep the marker in the body and leave all other content unchanged.
 
-A false or missing flag permits an offer to onboard, not a blocker for ordinary tasks. The public template remains unpersonalized regardless of this flag; first verify the target directory is the owner's private vault before collecting personal context.
+Leave an already-true marker unchanged. Do not infer state from examples or placeholders, or create or repair missing, malformed or duplicate state as part of finishing. A requested repair needs a separate exact proposal and approval. A true, false or absent flag does not block ordinary tasks or revisiting onboarding. The flag does not establish a private vault or authorize writing into it.

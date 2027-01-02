@@ -6,11 +6,15 @@ A personal, agent-neutral second brain built from Markdown files: life, career, 
 
 ## Create a private vault
 
-Give your agent this prompt:
+**Guided setup.** Use an agent host that can access the selected local folder with your permission. Guided creation needs to inspect, copy and verify files, including hidden files; from a ZIP it also needs to inspect and extract the archive and check hashes. Personalization needs the private vault's active instructions and permission for any writes. Cowork, Claude Code and Codex are examples to evaluate for those capabilities in your setup, not tested compatibility or automatic skill-discovery claims.
+
+**Manual setup.** If the host cannot access local files, or you prefer not to use an agent, use the manual steps below. A file manager and text editor are enough; no account, Obsidian, integration, installer or CLI is needed.
+
+For guided setup, give your agent this prompt:
 
 > Read https://raw.githubusercontent.com/nosoycesaros/tustaruma/refs/heads/main/docs/create-vault-prompt.md and help me configure my first Tustaruma vault.
 
-The agent will ask where to create your vault and obtain approval before copying the blank template, then help you get started. Personalization writes require separate approval.
+The agent will establish the destination and obtain approval before copying the blank template. Optional personalization follows the installed private vault's rules and requires separate consent for writes.
 
 Alternatively, create the vault manually:
 

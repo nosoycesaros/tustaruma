@@ -1,41 +1,49 @@
 ---
 name: tustaruma-onboarding
-description: "Get useful help quickly, then optionally personalize a private Tustaruma vault and check chosen source access."
+description: "Personalize a verified private Tustaruma vault at the owner's pace, with optional scoped capture."
 ---
 
 # Get started with your private vault
 
 ## Before collecting information
 
-Confirm the target is a PRIVATE vault separate from the public template before collecting personal context. If it is the public source, explain private-copy setup in `START-HERE.md` and stop the personal interview. Verify file access; if unavailable, offer a manual edit checklist or work from supplied text without claiming access.
+Establish the resolved location of the owner's selected PRIVATE vault, its separation from the public source, read access and the ability to use its instructions as the active context. Reuse verified creation evidence or the owner's explicit identification plus observed location, access and readable canonical instructions; do not ask for duplicate confirmation. A supplied path, recognizable filename, earlier consent or setup flag is not proof. For the public source, explain private-copy setup in `START-HERE.md`. If evidence is ambiguous, ask one focused question; if you cannot establish access or safely switch from public instructions, stop personal collection and offer manual guidance or a new private session.
 
-Read root `AGENTS.md` and its personal rules/routing, `wiki/SCHEMA.md`, and accessible `resources/me.md`, `resources/voice-principles.md`, `resources/ways-of-working.md` and `resources/setup-state.md`. Read selected project/source pages only when relevant; do not scan the whole vault. Use the explicit `onboarding_confirmed` flag, not placeholder detection. A false/missing flag permits an offer, never blocks ordinary tasks.
+Read installed root `AGENTS.md`, applicable owner rules including `resources/personal-rules.md`, and the relevant accessible profile, voice, working-habit and setup-state files. Read selected project/source pages only when relevant; do not scan the whole vault. If an applicable rule cannot be checked, do not write until clarified. If the private vault is readable but not writable, explain the limitation and offer a no-write introduction or manual guidance, not a capture opt-in.
 
 ## Conversation contract
 
-- Explain the immediate benefit in plain language: a little context helps produce useful next actions or drafts; everything else can wait. Avoid a corporate intake or a list of files to fill.
-- Default to one focused question per turn; use a small related batch if the owner requests it. Ask only for missing information useful to the current task and reuse saved or available conversational answers.
-- Accept "skip," "use existing defaults," and "help me with this now." Keep unknowns explicit. No biography, private writing sample, employer, title, manager, team, connector or workstation is required.
-- When context suffices, offer a small **unsaved** result immediately: one next action or a short draft. Do not gate help on profile completion, project creation, external checks, file approval or the completion flag. Drafting never authorizes sending.
-- Pause the interview when the owner switches to a task. On resume, reuse relevant context; do not restart the questionnaire. Clarify material conflicts with saved preferences: task-specific exception or proposed durable change? Preserve saved text until an exact edit is approved.
+- Explain that a little context helps future assistance. Ask what prompted the owner to personalize and what would be useful to know about them, their life or work. Follow their chosen thread: roles, interests, priorities, boundaries or preferences. Do not infer identity, responsibilities, commitments or deadlines.
+- Default to one focused question per turn; use a small related batch if requested. Reuse saved and available conversational answers; ask only about relevant gaps. Accept skips and unknowns. Name, language, tone, level of detail, career and relationships are optional.
+- Use generic defaults without turning them into personal facts. If requested, give short synthetic voice variants labeled as illustrations; only stated or selected preferences count. Distinguish an audience-specific choice from a general preference. Never require private writing samples or infer personality.
+- Recognize recurring work, ongoing areas and finite projects when relevant. A project mention is context, not a request for advice, a budget, a campaign, a scaffold or a source inventory. Do not require a project or a deliverable. Use the normal workflow only when the owner asks for that work; attribute owner reports without inventing verification, status or dates.
+- When the owner wants help now, pause onboarding and help with the task under its own permissions. Do not gate help on profile, project, source checks, writes or completion state. On resume, reuse relevant answers without restarting the interview; earlier capture consent does not resume.
+- Answer configuration questions directly: what is required for the chosen mode, what is optional and what capability is missing, if any. Distinguish verified saved items and paths, conversational or unsaved items, and what you could not verify. Do not pivot into project questions or make integrations prerequisites.
 
-## 1. Minimal profile and voice (optional)
+## Capture choices and authorization
 
-Offer to establish current focus, useful boundaries and how drafts should sound before broader project discovery. Preferred name, language, tone and detail can remain unspecified; do not present them as a required checklist. Career context and relationships are optional and only relevant when the task needs them.
+Before a proposed ordinary write, explain the choices in the selected private vault. Offer only applicable categories and existing files you can inspect: ordinary profile context in `resources/me.md`, voice preferences in `resources/voice-principles.md`, and working preferences in `resources/ways-of-working.md`. Name the resolved vault, categories and exact paths offered. Do not treat agreement to talk, silence or creation approval as permission to save. Leave any information shared before consent unsaved unless the owner explicitly includes it or approves an exact proposal.
 
-Propose short text for `resources/me.md` and `resources/voice-principles.md` using stated or selected preferences only. Existing generic writing defaults can support immediate work without becoming asserted personal traits. If the owner wants help choosing voice, offer short synthetic variants labeled **illustrations**, not facts or personality assessments. A comparison exercise is optional. Redacted samples are optional; never request private messages to fill a quota. Distinguish audience-specific choices from general voice defaults.
+- **Incremental:** With explicit opt-in to that offer, save relevant, explicitly stated or selected, non-sensitive, non-conflicting facts in small edits as they arrive. No repeated exact-text approval is needed for those edits unless a stricter rule applies. Do not backfill task information unless the owner explicitly includes it in a fresh grant or approves an exact proposal.
+- **Review first:** Show the target file, section, exact text, source/date and material unknowns. Wait for explicit approval of the proposed scope and any host approval. Unapproved proposals remain unapplied.
+- **No capture:** Continue without writes or unsolicited save proposals. An unclear choice never authorizes incremental writes. Do not keep asking after a refusal or do an end-of-session catch-up.
 
-## 2. Usual work and one useful project (optional)
+Both the installed root rules and this canonical skill must authorize incremental capture. Older or conflicting instructions, including exact-review wording in an applicable customized resource or old pasted prompt, cannot be bypassed. Use exact review only if applicable rules are known and permit it; otherwise offer no capture. Never replace instructions to enable capture. Follow all host approval requirements for each operation and accept denial without repeated attempts.
 
-Offer to learn the kinds of projects the owner usually handles and their note-capture, action-tracking or review habits, one relevant question at a time. Distinguish projects with an outcome from ongoing areas; no corporate hierarchy or review schedule is assumed.
+Keep the grant conversational, not in setup state or any file. It ends on revocation, pause, ordinary task switch, finish, session end, vault or material scope change, or loss of reliable consent or private-context evidence. Stop affected writes before the next edit; honor narrower scope immediately and get fresh opt-in before resuming incremental capture after the grant ends. Do not undo earlier saves without specific authorization. Honor a known review-first or no-capture choice on resume unless the owner changes it.
 
-Propose a lightweight `resources/ways-of-working.md` overview and established goals in `wiki/role/priorities.md` when useful. Select one initial project, not a page for every interest. Follow `.agents/skills/tustaruma-scaffold/SKILL.md` for an approved project proposal: outcome, known state and one next action are enough. Supporting people, board, MEMORY or workstation pages are optional and need a real use and approval.
+## Make and verify a narrow edit
 
-Attribute owner-reported context to the owner; do not turn it into externally verified status. Do not inherit `active` status or a verification date from a seed. Label unverified external state and unknown status explicitly; record verification only for the information actually checked against its stated source.
+1. Recheck active private context, permissions, scope, path containment, target identity and expected section/content immediately before writing. Do not create a missing resource, follow a redirect to another file or edit content that has changed since inspection. Use a conditional edit if available. If inspection or preservation is not possible, skip the write.
+2. Deduplicate. Append or fill unused sections or placeholders, preserve established content and metadata, and set `updated` in frontmatter to the actual edit date only on files changed. Leave generic seed guidance labeled as generic; you may add a clearly attributed owner preference that differs from a generic default without rewriting that guidance. A stored owner preference is different: ask whether a material conflict is a one-off or a proposed durable change. Preserve it until an exact revision or removal is separately authorized.
+3. Use separate approval for minimum exact text and destination before retaining any otherwise permitted sensitive or private third-party detail. Omit unnecessary identifying details. Never retain credentials, passwords, access tokens or recovery codes, even with approval or in proposals or reports.
+4. Re-read each changed file to verify the result. Name what was confirmed and the path. Separate skipped, denied, failed, unverified and already-present items from verified saves; a no-op is not a new save. Report partial success per file; do not assume batch atomicity, blindly retry or roll back.
 
-## 3. Where information lives (only when relevant)
+The grant does not cover new pages, project or source-map updates, rules, logs, setup state, audit, external reads or actions, installations or scheduling. Use the appropriate separate workflow only if requested. Read `wiki/SCHEMA.md` for wiki writes, and retain exact approval, provenance, index entries for new pages and a log entry per approved wiki batch. Storage does not authorize disclosure.
 
-Ask where the selected project's tasks, documentation, planning or decisions are authoritative, not just which products the owner uses. Local Markdown can be canonical. Propose specific supplied URLs/identifiers, what each source governs and unresolved authority conflicts in `wiki/systems/systems-of-record.md`. Projects and ways of working link to that map instead of duplicating source inventories. Local summaries do not supersede external authorities.
+## Optional source discovery
+
+Only if the owner chooses source discovery for a relevant project, ask where its tasks, documentation, planning or decisions are authoritative, not just which products they use. Local Markdown can be canonical. Propose specific supplied URLs/identifiers, what each source governs and unresolved authority conflicts in `wiki/systems/systems-of-record.md`. Projects and ways of working link to that map instead of duplicating source inventories. Local summaries do not supersede external authorities.
 
 A source location is not access permission. Offer to test minimal read access using **already available tools and access**, or defer checks and use local context. No account, plugin or connector is required. Never install software, initiate authentication, configure accounts/connectors, collect secrets, monitor, schedule or synchronize during onboarding.
 
@@ -56,12 +64,10 @@ A source location is not access permission. Offer to test minimal read access us
 
 Offer a redacted local extract or local-only work when a check is unavailable. Access results alone never advance project `as_of` or `sor_last_synced`; a separate substantive comparison is needed. Results and locations remain proposed text until storage is approved.
 
-## 4. Review, save only approved scope, and finish
+## Finish on the owner's terms
 
-When there is useful context to retain, show a bounded numbered batch: target file/section, exact text, source/date and material unknowns. Do not interrupt every answer with a write request or require a save to continue. Profile and voice go in their resource files; habits in ways of working; source authority/access in the source map; project facts in the selected wiki page.
+Once there is a useful starting point, offer to finish or continue. Accept finish at any point, without a profile, project or any saves. Summarize verified saves and paths, or say nothing was confirmed saved. Future conversations can add context. Mention “Audit this session” as a separate user-triggered review of exact proposals requiring approval; do not run or schedule it. Continuing does not set the flag. Finishing does not approve any pending proposals.
 
-Wait for approval before durable writes and preserve existing content. Include index entries for new wiki pages and one `wiki/log.md` entry per approved wiki batch. Set `updated` only on edited wiki/resource pages to the actual edit date; change verification dates only for verified content, never blindly replace placeholder dates.
+Check `resources/setup-state.md` for the explicit standalone Markdown body marker, not placeholders, code examples or YAML keys. If there is one unambiguous `onboarding_confirmed: false` body marker with no duplicate or malformed marker, offer the exact edit to `onboarding_confirmed: true` and the actual `updated` edit date. One response can authorize both finishing and recording if it clearly approves both; a bare “finish” ends the conversation without a write. Apply the same target, permission and verification checks as above, preserving all other content. Report the flag as recorded only after re-reading it successfully.
 
-Ask the owner to confirm the minimal setup (profile/boundaries and a first useful goal or project, with optional fields skipped or defaults accepted). Only after explicit confirmation propose setting `onboarding_confirmed: true` in `resources/setup-state.md`. An early useful result is not completion consent. Report saved paths, deferred choices and material unknowns without calling optional gaps failures. Offer further local help or an owner-triggered audit; never make accounts, access checks or scheduling prerequisites.
-
-Never store credentials, passwords, access tokens or recovery codes in the vault, even if supplied in source material. Redact secrets and minimize sensitive personal or third-party details.
+A verified already-true marker needs no write. Missing or inaccessible state, a malformed or duplicate marker, denial, failure or an unverified edit does not prevent conversational completion; report the file state separately and do not claim a save. Do not create or repair the file, move the marker into frontmatter or normalize it as part of finishing; a requested repair needs a separate exact proposal and approval. True, false and absent state never gate ordinary tasks or revisiting setup.

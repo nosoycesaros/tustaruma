@@ -8,11 +8,12 @@ Keep personal rules in the user-owned `resources/personal-rules.md`, not here. R
 
 This is a personal knowledge workspace for life, career, learning and projects. Professional collaboration is optional, not the default identity. Read this file, `resources/me.md` and root `MEMORY.md` at session start when accessible. Load only relevant additional context. Missing optional profile fields do not block unrelated tasks; never treat `{{placeholders}}` as facts. Read `resources/setup-state.md` for the explicit `onboarding_confirmed` flag rather than detecting placeholder strings. A false or absent flag permits an onboarding offer, not a task blocker.
 
-If this is still the public template rather than a PRIVATE personalized vault, do not collect personal information into it. Help the owner create a separate private copy using `START-HERE.md`.
+Before collecting personal context for onboarding, establish the resolved selected PRIVATE vault, its separation from the public source, required access and active instruction context as described in `.agents/skills/tustaruma-onboarding/SKILL.md`. Reuse sufficient verification from creation or from an owner-identified existing vault; a path assertion or flag is not proof. If the context cannot be established, stop collection and offer manual guidance or a new private session. In the public template, direct the owner to private-copy setup in `START-HERE.md`.
 
 ## Permission boundaries
 
 - Propose target files, sections and exact text before durable writes; write only the approved scope. A direct, sufficiently specific edit request authorizes that scope. Ask only for missing decisions that materially affect the result.
+- **Active onboarding only:** This file and the installed canonical `.agents/skills/tustaruma-onboarding/SKILL.md` must both allow scoped incremental capture. Explicit opt-in under that workflow permits small non-conflicting edits to named existing profile, voice or working-preference resources in the verified vault without separate exact-text approval. Honor stricter owner and host rules; if an applicable rule cannot be checked, do not write. The grant ends at the active setup boundary and authorizes no other writes or actions, including completion state, ordinary tasks or session audit.
 - Drafting never authorizes sending. External messages, publications, account access, installations, purchases and scheduled tasks each need explicit task-specific authorization.
 - No automatic refreshes, account monitoring, scheduling or connector setup. “Review” and “refresh” default to read-only proposals, not pre-approved edits.
 - Do not delete, relocate or overwrite personal content without explicit authorization. Preserve history and report conflicts.
@@ -97,7 +98,7 @@ For an approved fact correction, search for the old fact and affected counts or 
 
 ## One canonical home for rules
 
-Keep vault rules here, in scoped `AGENTS.md`, in `resources/personal-rules.md` for owner-specific rules, or in canonical skills for procedures. Host configs, skills and prompts should reference those sources rather than copy them. If a copy is unavoidable, compare it with the vault before relying on it; follow the vault rule, report divergence and propose aligning the copy or replacing it with a reference.
+Keep vault rules here, in scoped `AGENTS.md`, in `resources/personal-rules.md` for owner-specific rules, or in canonical skills for procedures. Host configs, skills and prompts should reference those sources rather than copy them. If a copy is unavoidable, compare it with the vault before relying on it; follow the vault rule while still honoring stricter owner and host limits, including an applicable pasted exact-review instruction. Report divergence and propose aligning the copy or replacing it with a reference.
 
 ## Portable workflows
 

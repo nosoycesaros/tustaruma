@@ -47,9 +47,9 @@ Use [START-HERE.md](START-HERE.md) to create a PRIVATE vault separate from the p
 
 Setup and future updates are manual. No runtime, CLI or build step is required. Copied optional application settings and adapters are not automatically installed or enabled.
 
-Get a useful next action or draft from supplied context first if you like; no saved profile or project page is needed for ordinary help. Optionally establish short profile/voice preferences, usual project types and working habits, then select one useful project. Remove irrelevant placeholder sections in your private copy. You do not need a manager, team, task tracker, account connector or workstation per interest. Add structure when it reduces repeated explanation.
+Start with what would be useful to know about you, or go straight to a local task. No saved profile or project page is needed for ordinary help. Share only relevant roles, interests, priorities, boundaries or preferences. Mentioning a project does not start planning or scaffolding. Add structure when it reduces repeated explanation.
 
-Onboarding can run through `.agents/skills/tustaruma-onboarding/SKILL.md` with any file-capable agent, or you can edit by hand. It asks one focused question at a time by default and reuses relevant existing answers. You can skip, accept generic defaults, pause or switch to a task. Optional voice illustrations and redacted writing samples are not prerequisites; only stated/selected preferences become proposed personal context.
+Use `.agents/skills/tustaruma-onboarding/SKILL.md` with a host that can access the verified private vault and use its instructions, or edit Markdown by hand without an agent. The guided flow asks one focused question at a time by default and reuses relevant answers. You can skip, use generic defaults without saving them as facts, pause or switch to a task. Voice illustrations and writing samples are optional. Finish without filling a profile or tracking a project; recording completion requires separate permission and never gates ordinary work.
 
 Profile and voice belong in `resources/me.md` and `resources/voice-principles.md`; recurring work and habits belong in `resources/ways-of-working.md`. For relevant projects, `wiki/systems/systems-of-record.md` maps authoritative locations and optional dated access results. Approve an enumerated set of minimal read checks using existing tools/access, or defer them. Onboarding never initiates authentication or installs/configures connections. Read consent is separate from saving results; neither successful access nor a local summary proves externally current status.
 
@@ -92,7 +92,7 @@ Compare conflicting claims by source authority, scope and date. Preserve unresol
 
 ## Approval and maintenance
 
-The owner controls writes. An agent proposes file, section, exact text and source, then applies the approved scope. A specific edit request may already authorize that scope. A request to review or refresh does not grant a blanket write exception. New wiki pages require index entries, and approved maintenance batches get log entries.
+The owner controls writes. Normally an agent proposes file, section, exact text and source, then applies the approved scope. A specific edit request may already authorize that scope. In active onboarding only, the installed `AGENTS.md` and canonical onboarding skill can allow explicit scoped incremental capture for named existing resources; you can choose exact review or no capture instead. Stricter owner and host rules still apply. The exception does not apply to ordinary tasks, session audit or wiki changes. A request to review or refresh does not grant blanket write permission. New wiki pages require index entries, and approved maintenance batches get log entries.
 
 | Need | Canonical skill |
 |---|---|

@@ -14,7 +14,7 @@ updated: "{{YYYY-MM-DD}}"
 
 ## Areas and projects
 
-{{Optional: the kinds of projects you usually handle and any ongoing areas. Start with one useful project; do not create a page for every interest. Use links to actual pages only.}}
+{{Optional: the kinds of projects you usually handle and any ongoing areas. Add context only where useful; no project page is required for onboarding. Use links to actual pages only.}}
 
 ## Sources and access
 
