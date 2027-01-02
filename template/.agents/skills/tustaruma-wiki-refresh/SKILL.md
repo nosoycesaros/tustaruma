@@ -17,6 +17,8 @@ Compare current state and open actions with actual evidence. Respect source auth
 
 List stale or unverified state, broken real wikilinks, missing index entries, off-taxonomy tags, oversized pages, placeholder values presented as facts and duplicated external statuses in MEMORY. Distinguish template/example links from broken real links. Note local-canonical tasks are allowed. Check optional external mirror drift only when relevant and accessible.
 
+Report wiki pages in scope that cite drafts as evidence, not links labeled as pending proposals. If `drafts/README.md` exists, report in-review drafts in scope whose registered `lands_in` paths do not resolve to wiki pages. If the register is absent, skip the register check; do not recreate it or fix any findings without approval.
+
 For each proposed correction show file, section, exact text, evidence/date and uncertainty. Propose changes to Current state or Open work only when supported; do not rewrite goals, relationships or decisions based on a task tracker alone.
 
 Flag departed people still referenced in open actions and, if the vault uses drafts, in relevant drafts. If they are named as owners or assignees, propose owner unknown or ask for the successor; retain their person pages and historical attributions.
