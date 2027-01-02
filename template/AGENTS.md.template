@@ -98,7 +98,7 @@ For an approved fact correction, search for the old fact and affected counts or 
 
 ## One canonical home for rules
 
-Keep vault rules here, in scoped `AGENTS.md`, in `resources/personal-rules.md` for owner-specific rules, or in canonical skills for procedures. Host configs, skills and prompts should reference those sources rather than copy them. If a copy is unavoidable, compare it with the vault before relying on it; follow the vault rule, report divergence and propose aligning the copy or replacing it with a reference.
+Keep vault rules here, in scoped `AGENTS.md`, in `resources/personal-rules.md` for owner-specific rules, or in canonical skills for procedures. Host configs, skills and prompts should reference those sources rather than copy them. If a copy is unavoidable, compare it with the vault before relying on it; follow the vault rule while still honoring stricter owner and host limits, including an applicable pasted exact-review instruction. Report divergence and propose aligning the copy or replacing it with a reference.
 
 ## Portable workflows
 

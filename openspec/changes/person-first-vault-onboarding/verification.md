@@ -1,5 +1,7 @@
 # Verification
 
+The planning artifacts were copied into the dedicated task worktree without moving or modifying the originals. The initial walkthrough below used base `4f38002`; the task branch was subsequently brought up to date with the drafts and change-safety changes on `main`. The combined root rules retain stricter applicable owner and host limits, including pasted exact-review instructions.
+
 Compared the 59 payload files and 39 directories (including hidden entries) with a fresh copy outside the checkout, then verified identical bytes and the three documented destination-only renames. The eight changed payload files matched the intended scope against `4f38002`. Checked root contributor context, the thin Claude pointer, seven canonical skills, adapters, commands and license equality. Checked 25 Markdown/wiki link candidates: four unmatched targets are unchanged examples (the guide's language-study example, two ellipses in the tech seed and a commented person placeholder). The wiki schema and workspace, scaffold and audit procedures were unchanged.
 
 ## Scripted instruction walkthrough
