@@ -54,6 +54,8 @@ For “remember this,” propose the destination and wording unless the owner ha
 
 Local files work without integrations. Follow external sources only within authorized access; use available tools without claiming a particular connector is required. An inaccessible source is a limitation to report, not a reason to guess. Newer timestamps alone do not settle conflicting claims: compare authority and scope, and flag unresolved conflicts.
 
+Name only owner-designated sources of truth; mark unknown sources *TBC*. See `wiki/SCHEMA.md` for sourcing and how to distinguish accountability from influence.
+
 Optional source metadata on wiki/resource files:
 
 ```yaml
@@ -77,6 +79,8 @@ AGENTS and MEMORY files are local-canonical and need no `sor_*` fields. Never sy
 ## Writing and maintenance
 
 Be direct, concise and honest about uncertainty. Match the owner's voice when drafting. Do not assume a manager, team, reporting relationship, budget or authority. Name the action owner only when the source establishes one; otherwise mark it unknown.
+
+Resolve name variants before creating person pages, keep departed people's pages without assigning them current work, and leave unanswered review items open. See `.agents/skills/tustaruma-workspace/SKILL.md`.
 
 Use path-qualified `[[wikilinks]]` for real related entities that have pages; do not invent pages to satisfy a link count. New wiki pages go into `wiki/index.md`; each approved maintenance batch gets an entry in `wiki/log.md`. Do not rewrite historical events to make them match today's facts; append corrections when needed.
 

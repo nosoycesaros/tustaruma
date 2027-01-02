@@ -8,8 +8,13 @@ updated: "{{YYYY-MM-DD}}"
 # {{Component}}
 
 **What it is:** {{1–2 sentences}}
-**Owner:** [[wiki/people/...]]
 **Repo:** see [[wiki/systems/systems-of-record]]
+
+## Ownership (optional)
+
+| Part | Owner | My role |
+|---|---|---|
+| {{part}} | {{confirmed owner, or unknown}} | {{confirmed: directs, consults or informed; otherwise unknown}} |
 
 ## Projects that use it
 

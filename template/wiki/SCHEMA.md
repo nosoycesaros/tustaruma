@@ -30,8 +30,8 @@ Closing or pausing means an approved status/outcome update, not deletion. Keep t
 
 | Folder | One page per… | Useful sections |
 |---|---|---|
-| `areas/` | Ongoing interest, commitment or responsibility | Summary, Current state, Related projects, Sources |
-| `projects/` | Effort with an intended outcome | Summary, Current state, Next actions and blockers, Key decisions, Sources |
+| `areas/` | Ongoing commitment or responsibility the vault owner is accountable for | Sources of truth, Summary, Current state, Related projects |
+| `projects/` | Effort with an intended outcome | Sources of truth, Summary, Current state, Next actions and blockers, Key decisions, Sources |
 | `role/` | Goals or responsibilities across personal/career life | Priorities, commitments, next steps; optional decision rights |
 | `people/` | Relevant person or relationship | Context, shared projects, useful preferences; professional title/role only if relevant |
 | `partners/` | Service provider, collaborator or optional vendor | Purpose, contacts, commitments, open questions, sources |
@@ -42,7 +42,9 @@ Closing or pausing means an approved status/outcome update, not deletion. Keep t
 | `1on1s/` | Optional recurring conversation | Dated agreed topics, decisions and actions |
 | `_review/` | Unresolved question set | Questions, evidence needed, resolution notes |
 
-Use the existing templates as starting points. `role/` has starter pages rather than a `_template.md`. Template fields are prompts, not required personal disclosures. Drop irrelevant sections in private pages. Propose a new section only when existing ones do not fit; include its conventions/template in the proposal.
+Use the existing templates as starting points. `role/` has starter pages rather than a `_template.md`. Template fields are prompts, not required personal disclosures. Drop irrelevant sections in private pages. Propose a new section only when existing ones do not fit; include its conventions/template in the proposal. For a section rename, follow the checklist in `.agents/skills/tustaruma-scaffold/SKILL.md`.
+
+For something the vault owner influences but is not accountable for, propose a page in the fitting existing section (for example `tech/` or `orgs/`), with a Part | Owner | My role table. Use directs, consults or informed for My role when confirmed; leave unknowns open. Confirm the wording before proposing an influence link in `wiki/role/responsibilities.md`. Do not add decision rights or accountabilities without owner confirmation.
 
 ## Frontmatter
 
@@ -96,3 +98,4 @@ Use a small taxonomy; propose additions before using them. Do not import an exte
 8. Keep pages scannable, roughly 200 lines or less where practical; propose splits rather than discarding history.
 9. Keep source identifiers and locations in `systems/` or a dedicated board page; other pages link to the canonical map instead of duplicating tables.
 10. A resolved review question is marked/dated or moved only within approved scope, not silently deleted. Never rewrite historical events to match current facts.
+11. Put **Sources of truth** near the top of area and project pages. List exactly the sources the owner names, with no added parent folders, sibling files or notes about what is not a source. For each unnamed source, mark it *TBC* and ask. Supporting evidence elsewhere on the page does not become a source of truth.
